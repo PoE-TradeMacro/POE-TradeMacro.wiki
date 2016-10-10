@@ -12,3 +12,8 @@
 > - 5l/6l
 > - (planned) item level if over 50 (6sockets) or of highest item level for crafting
 > - (planned) item sub type if it's a desired crafting base
+
+#### 4. Can't you just use the advanced search for uniques on rare items, too? ####
+
+> In theory, probably. Needs more work/time to implement though. No ETA on this. Help is always appreciated.
+
