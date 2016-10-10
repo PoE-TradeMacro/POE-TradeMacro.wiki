@@ -1,1 +1,13 @@
-#
+|Option |Description|
+|---	|---	|
+|ShowItemResults   	| Number of items displayed in search results.  	|
+|ShowAccountName   	| Show sellers account name in search results tooltip  	|
+|ShowUpdateNotifications   	|  Notifies you when there's a new stable release available. 	|
+|OpenWithDefaultWin10Fix   	|  If your PC always asks you what program to use to open the wiki-link, enable this to let ahk find your default program from the registry. 	|
+|SearchLeague   	| Defaults to "standard" or "tmpstandard" if there is a Temp-League active at the time of script execution. "tmpstandard" and "tmphardcore" are automatically replaced with their permanent counterparts if no Temp-League is active.  	|
+|GemLevel   	| Gem level is ignored in the search unless it's equal or higher than this value. Set to something like 30 to completely ignore the level.  	|
+|GemQualityRange   	| Use this to set a range to quality Gem searches. For example a range of 1  searches 14% - 16% when you have a 15% Quality Gem. Setting it to 0 (default) uses your Gems quality as min_quality without max_quality in your search.  	|
+|OnlineOnly   	|   	|
+|Corrupted   	|   	|
+|AdvancedSearchModValueRange   	|  Advanced search lets you select the items mods to include in your search and lets you set their min/max values. These min/max values are pre-filled, to calculate them we look at the difference between the mods theoretical max and min value and treat it as 100%. We then use this modifier as a percentage of this differences to create a range (min/max value) to search in.  	|
+|RemoveMultipleListingsFromSameAccount   	| Removes multiple listings from the same account from your search results (to combat market manipulators). The removed items are also removed from the average and`nmedian price calculations.  	|
