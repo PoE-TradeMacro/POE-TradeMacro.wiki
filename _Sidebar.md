@@ -1,3 +1,3 @@
-1. [Overview](https://github.com/thirdy/POE-TradeMacro/wiki/Overview)
+1. [Home](https://github.com/thirdy/POE-TradeMacro/wiki/Home)
 + [Usage - Installation](https://github.com/thirdy/POE-TradeMacro/wiki/Usage---Installation)
 + [FAQ](https://github.com/thirdy/POE-TradeMacro/wiki/FAQ)
