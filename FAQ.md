@@ -10,10 +10,14 @@
 
 > Not yet. Regarding normal/magic/rare items: So far it only considers the item name and type (amulet for example) but ignores the name if the item has more important properties:
 > - 5l/6l
-> - (planned) item level if over 50 (6sockets) or of highest item level for crafting
+> - (planned) item level is of highest item level needed for crafting
 > - (planned) item sub type if it's a desired crafting base
 
 #### 4. Can't you just use the advanced search for uniques on rare items, too? ####
 
 > In theory, probably. Needs more work/time to implement though. No ETA on this. Help is always appreciated.
 
+#### 5. How does searching uniques work? ####
+
+> `Ctrl + d`: Item name and item level ([planned] if over 50), sockets/links (if 5l/6l) are used. 
+> `Ctrl + shift + d`: In addition you can select the items mods which can have variable rolls and set their min-/max-values.
