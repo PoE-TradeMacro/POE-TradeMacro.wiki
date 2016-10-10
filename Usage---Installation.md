@@ -7,3 +7,12 @@
 6. A lot of options, including the league can be changed by opening the settings window or editing `trade_config.ini`.   
 
 > **Right-click the script icon in your system tray and select `PoE Item Info Settings` to open the settings window and to edit both `PoE-ItemInfos` and `PoE-TradeMacros` settings.**
+
+####Shortcuts####
+
+- `ctrl+c`      : See item info (via PoE-ItemInfo). 
+- `ctrl+d`      : Search item on poe.trade.
+- `ctrl+shift+d`: Advanced item search for `uniques`. 
+- `ctrl+i`      : Custom text input search.
+- `ctrl+w`      : Open the items wiki page. 
+- `ctrl+q`      : Open the item search on poe.trade instead. 
