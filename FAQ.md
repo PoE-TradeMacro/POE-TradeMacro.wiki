@@ -6,7 +6,7 @@
 
 > No, you can right-click the scripts icon in your system tray and select "PoE Item Info Settings" to edit both PoE-ItemInfos and PoE-TradeMacros settings.
 
-#### 3. Can this script price rare items? ####
+#### 3. Can this script price `rare` items? ####
 
 > Not yet. Regarding normal/magic/rare items: So far it only considers the item name and type (amulet for example) but ignores the name if the item has more important properties:
 > - 5l/6l
@@ -17,7 +17,13 @@
 
 > In theory, probably. Needs more work/time to implement though. No ETA on this. Help is always appreciated.
 
-#### 5. How does searching uniques work? ####
+#### 5. How does searching `uniques` work? ####
 
-> `Ctrl + d`: Item name and item level ([planned] if over 50), sockets/links (if 5l/6l) are used. 
+> `Ctrl + d`: Item name and item level ([planned] if over 50), sockets/links (if 5l/6l) are used. Corrupted items are ignored unless yours is corrupted or unless you've overwritten it by setting the `Corrupted` option in the settings.
 > `Ctrl + shift + d`: In addition you can select the items mods which can have variable rolls and set their min-/max-values.
+
+#### 6. How does searching `gems` work? ####
+
+> - If your gem is corrupted, so are all results, if your's is not, so aren't the results.
+> - If the gem level is 16 or higher, the level is included as min-level. This can be customized by changing the `GemLevel` setting.
+> - If your gem has quality it is inluded as min-quality and max-quality (exact match). This can be changed to a range (`min-quality = gemQuality - x` and `max-quality = gemQuality + x`) by editing the `GemQualityRange` setting.   
