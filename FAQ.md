@@ -5,3 +5,10 @@
 #### 2. Do I have to edit the .ini file to change settings? #####
 
 > No, you can right-click the scripts icon in your system tray and select "PoE Item Info Settings" to edit both PoE-ItemInfos and PoE-TradeMacros settings.
+
+#### 3. Can this script price rare items? ####
+
+> Not yet. Regarding normal/magic/rare items: So far it only considers the item name and type (amulet for example) but ignores the name if the item has more important properties:
+> - 5l/6l
+> - (planned) item level if over 50 (6sockets) or of highest item level for crafting
+> - (planned) item sub type if it's a desired crafting base
