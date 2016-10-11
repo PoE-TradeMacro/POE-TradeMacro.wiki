@@ -22,7 +22,7 @@
 
 > `Ctrl + d`: Item name and item level ([planned] if over 50), sockets/links (if 5l/6l) are used. Corrupted items are ignored unless yours is corrupted.  
 
-> `Ctrl + shift + d`: In addition you can select the items mods which can have variable rolls and set their min-/max-values.
+> `Ctrl + alt + d`: In addition you can select the items mods which can have variable rolls and set their min-/max-values.
 
 #### 6. How does searching `gems` work? ####
 
