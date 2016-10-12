@@ -7,8 +7,8 @@ With TradeMacro, price checking is added via **ctrl+d**, **ctrl+alt+d** or **ctr
 
 See the following pages for more information.
 
-[Go to Usage - Installation](https://github.com/thirdy/POE-TradeMacro/wiki/Usage---Installation)
+[Go to: Usage - Installation - Shortcuts](https://github.com/thirdy/POE-TradeMacro/wiki/Usage---Installation)
 
-[Go to FAQ](https://github.com/thirdy/POE-TradeMacro/wiki/FAQ)
+[Go to: FAQ](https://github.com/thirdy/POE-TradeMacro/wiki/FAQ)
 
-[Go to Options](https://github.com/thirdy/POE-TradeMacro/wiki/Options)
+[Go to: Options](https://github.com/thirdy/POE-TradeMacro/wiki/Options)
