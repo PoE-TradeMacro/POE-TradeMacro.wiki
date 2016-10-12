@@ -13,6 +13,6 @@
 - `ctrl+c`      : See item info (via PoE-ItemInfo). 
 - `ctrl+d`      : Search item on poe.trade.
 - `ctrl+alt+d`  : Advanced item search for `uniques`. 
-- `ctrl+i`      : Custom text input search.
+- `ctrl+i`      : Opens a text input where you can type an item name to search for.
 - `ctrl+w`      : Open the items wiki page. 
 - `ctrl+q`      : Open the item search on poe.trade instead. 
