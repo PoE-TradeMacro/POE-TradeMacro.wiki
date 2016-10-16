@@ -20,7 +20,7 @@
 
 #### 5. How does searching `uniques` work? ####
 
-> `Ctrl + d`: Item name and item level ([planned] if over 50), sockets/links (if 5l/6l) are used. Corrupted items are ignored unless yours is corrupted.  
+> `Ctrl + d`: Item name sockets and links (if 5l/6l) are used. Corrupted items are ignored unless yours is corrupted. We also take the item levels needed to 5s/6s an item into consideration. For example excluding items below iLvl 50 if yours is 50+ on item Body Armour and 2h bases. 
 
 > `Ctrl + alt + d`: In addition you can select the items mods which can have variable rolls and set their min-/max-values.
 
