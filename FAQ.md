@@ -21,7 +21,7 @@
 
 #### 5. How does searching `uniques` work? ####
 
-> `Ctrl + d`: Item name, sockets and links (if 5L/6L) are used. Corrupted items are being ignored unless yours is corrupted, too. We also take the item levels needed to 5s/6s an item into consideration. For example excluding items below iLvl 50 if yours is 50+ on Body Armour and 2H bases. 
+> `Ctrl + d`: Item name, sockets and links (if 5L/6L) are used. The results have the same corruption state as your item (No/Yes). We also take the item levels needed to 5s/6s an item into consideration. For example excluding items below iLvl 50 if yours is 50+ on Body Armour and 2H bases. 
 
 > `Ctrl + alt + d`: In addition to the above you can select the items mods which can have variable rolls and set their min-/max-values. You can also select enchantments and corrupted implicit mods (those are being ignored in the default search).
 
