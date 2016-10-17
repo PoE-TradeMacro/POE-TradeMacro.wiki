@@ -9,23 +9,24 @@
 
 #### 3. Can this script price `rare` items? ####
 
-> Not yet. Regarding normal/magic/rare items: So far it only considers the item name and type (amulet for example) but ignores the name if the item has more important properties:
-> - 5l/6l
-> - (planned) item level is of highest item level needed for crafting
-> - (planned) item sub type if it's a desired crafting base
+> Not yet. Regarding normal/magic/rare items: So far it only considers the item name (Jewels and Flasks) or type (Amulet for example). The following important properties are also considered:
+> - 5L/6L
+> - Item level if it has the highest item level needed for crafting (for example ">= 84" for armour pieces).
+> - Item sub type if it's a desired crafting base (for example "Hubris Circlet").
+> - Enchantments and corrupted implicit mods.
 
 #### 4. Can't you just use the advanced search for uniques on rare items, too? ####
 
-> In theory, probably. Needs more work/time to implement though. No ETA on this. Help is always appreciated.
+> In theory, probably. Needs more work/time to implement though. No ETA on this, no promises. Help is always appreciated.
 
 #### 5. How does searching `uniques` work? ####
 
-> `Ctrl + d`: Item name sockets and links (if 5l/6l) are used. Corrupted items are being ignored unless yours is corrupted, too. We also take the item levels needed to 5s/6s an item into consideration. For example excluding items below iLvl 50 if yours is 50+ on item Body Armour and 2h bases. 
+> `Ctrl + d`: Item name, sockets and links (if 5L/6L) are used. Corrupted items are being ignored unless yours is corrupted, too. We also take the item levels needed to 5s/6s an item into consideration. For example excluding items below iLvl 50 if yours is 50+ on Body Armour and 2H bases. 
 
-> `Ctrl + alt + d`: In addition you can select the items mods which can have variable rolls and set their min-/max-values.
+> `Ctrl + alt + d`: In addition to the above you can select the items mods which can have variable rolls and set their min-/max-values. You can also select enchantments and corrupted implicit mods (those are being ignored in the default search).
 
 #### 6. How does searching `gems` work? ####
 
-> - If your gem is corrupted, so are all results, if your's is not, so aren't the results.
+> - The results have the same corruption state as your gem (No/Yes).
 > - If the gem level is 16 or higher, the level is included as min-level. This can be customized by changing the `GemLevel` setting.
 > - If your gem has quality it is inluded as min-quality and max-quality (exact match). This can be changed to a range (`min-quality = gemQuality - x` and `max-quality = gemQuality + x`) by editing the `GemQualityRange` setting.   
