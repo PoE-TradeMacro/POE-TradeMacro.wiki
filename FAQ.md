@@ -12,7 +12,7 @@
 > Not yet. Regarding normal/magic/rare items: So far it only considers the item name (Jewels and Flasks) or type (Amulet for example). The following important properties are also considered:
 > - 5L/6L
 > - Item level if it has the highest item level needed for crafting (for example ">= 84" for armour pieces).
-> - Item sub type if it's a desired crafting base (for example "Hubris Circlet").
+> - Item sub type if it's a desired crafting base (for example "Hubris Circlet") and has the proper item level.
 > - Enchantments and corrupted implicit mods.
 
 #### 4. Can't you just use the advanced search for uniques on rare items, too? ####
