@@ -12,3 +12,5 @@ See the following pages for more information.
 [Go to: FAQ](https://github.com/thirdy/POE-TradeMacro/wiki/FAQ)
 
 [Go to: Options](https://github.com/thirdy/POE-TradeMacro/wiki/Options)
+
+[Go to: Troubleshooting](https://github.com/thirdy/POE-TradeMacro/wiki/Troubleshooting)
