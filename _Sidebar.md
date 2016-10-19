@@ -2,3 +2,4 @@
 + [Usage - Installation - Shortcuts](https://github.com/thirdy/POE-TradeMacro/wiki/Usage---Installation)
 + [FAQ](https://github.com/thirdy/POE-TradeMacro/wiki/FAQ)
 + [Options](https://github.com/thirdy/POE-TradeMacro/wiki/Options)
++ [Troubleshooting](https://github.com/thirdy/POE-TradeMacro/wiki/Troubleshooting)
