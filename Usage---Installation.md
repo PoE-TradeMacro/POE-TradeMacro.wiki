@@ -2,7 +2,7 @@
 1. Install AHK (http://ahkscript.org)
 2. Download the [latest release](https://github.com/thirdy/POE-TradeMacro/releases/) and extract the zip-file. 
 3. Make sure to run PoE in (borderless) windowed mode. Otherwise it won't work!
-4. Run _Run_Only_This.ahk_.
+4. Run **_Run_Only_This.ahk_**.
 5. Default league is set to `tmpstandard` (Softcore Temp-League).
 6. A lot of options, including the league can be changed by opening the settings window or editing `trade_config.ini`.   
 
@@ -10,9 +10,11 @@
 
 ####Shortcuts####
 
-- `ctrl+c`      : See item info (via PoE-ItemInfo). 
-- `ctrl+d`      : Search item on poe.trade.
-- `ctrl+alt+d`  : Advanced item search for `uniques`. 
-- `ctrl+i`      : Opens a text input where you can type an item name to search for.
-- `ctrl+w`      : Open the items wiki page. 
-- `ctrl+q`      : Open the item search on poe.trade instead of showing a tooltip with results. 
+|Shortcut|Description|
+|---	|---	|
+| ctrl+c      | See item info (via PoE-ItemInfo). 
+| ctrl+d      | Search item on poe.trade.
+| ctrl+alt+d  | Advanced item search for `uniques`. 
+| ctrl+i      | Opens a text input where you can type an item name to search for.
+| ctrl+w      | Open the items wiki page. 
+| ctrl+q      | Open the item search on poe.trade instead of showing a tooltip with results.
