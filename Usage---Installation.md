@@ -18,3 +18,7 @@
 | ctrl+i      | Opens a text input where you can type an item name to search for.
 | ctrl+w      | Open the items wiki page. 
 | ctrl+q      | Open the item search on poe.trade instead of showing a tooltip with results.
+
+####Additional Macros####
+
+`AdditionalMacros.txt` allows you to add your own macros to be included in the script or to use some of the already created macros. Simply remove the comment by deleting the `;` in front of a line.
