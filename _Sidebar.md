@@ -3,3 +3,4 @@
 + [FAQ](https://github.com/thirdy/POE-TradeMacro/wiki/FAQ)
 + [Options](https://github.com/thirdy/POE-TradeMacro/wiki/Options)
 + [Troubleshooting](https://github.com/thirdy/POE-TradeMacro/wiki/Troubleshooting)
++ [Data](https://github.com/thirdy/POE-TradeMacro/wiki/Data)
