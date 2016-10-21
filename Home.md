@@ -2,6 +2,10 @@ Welcome to the POE-TradeMacro wiki!
 
 More detailed info about POE-TradeMacro can be found here. We'll use this wiki to provide a full guide and add more details.
 
+#### Warning   
+
+Never completely trust any price checking tool. Inform yourself about what this tool can do and what not (FAQ for example). Use the tools average and median prices to quickly judge if the first results could be accurate or totally wrong. When in doubt ask other people or do some manual checks.
+
 [Go to: Usage - Installation - Shortcuts](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/Usage---Installation)
 
 [Go to: FAQ](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/FAQ)
