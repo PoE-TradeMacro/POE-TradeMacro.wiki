@@ -15,3 +15,4 @@ These settings can be changed by editing `trade_config.ini` or (**preferred**) b
 |Corrupted   	| `Either`, `Yes`, `No` :  This setting gets ignored when you use the search on corrupted items. 	|
 |AdvancedSearchMod ValueRange   	|  Advanced search lets you select the items mods to include in your search and lets you set their min/max values. These min/max values are pre-filled, to calculate them we look at the difference between the mods theoretical max and min value and treat it as 100%. We then use this modifier as a percentage of this differences to create a range (min/max value) to search in.  	|
 |RemoveMultipleListings FromSameAccount   	| Removes multiple listings from the same account from your search results (to combat market manipulators). The removed items are also removed from the average and`nmedian price calculations.  	|
+|PrefillMinValue / PrefillMaxValue	|Enable/Disable automatically filling out the min and max values on the advanced search GUI	|
