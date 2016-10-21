@@ -1,6 +1,6 @@
 
 1. Install AHK (http://ahkscript.org)
-2. Download the [latest release](https://github.com/thirdy/POE-TradeMacro/releases/) and extract the zip-file. 
+2. Download the [latest release](https://github.com/POE-TradeMacro/POE-TradeMacro/releases/latest) and extract the zip-file. 
 3. Make sure to run PoE in (borderless) windowed mode. Otherwise it won't work!
 4. Run **_Run_Only_This.ahk_**.
 5. Default league is set to `tmpstandard` (Softcore Temp-League).
