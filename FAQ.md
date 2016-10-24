@@ -30,3 +30,10 @@
 > - The results have the same corruption state as your gem (No/Yes).
 > - If the gem level is 16 or higher, the level is included as min-level. This can be customized by changing the `GemLevel` setting.
 > - If your gem has quality it is inluded as min-quality and max-quality (exact match). This can be changed to a range (`min-quality = gemQuality - x` and `max-quality = gemQuality + x`) by editing the `GemQualityRange` setting.   
+
+
+#### 7. How does searching `corrupted` items work in general? ####
+
+> The search only looks for items with the same state as yours (No/Yes) unless you override this logic with the `Corrupted` and `CorruptedOverride` options in the settings menu. Using this forces the search to always use the selected state.   
+
+> **Warning**: If you use "Either" or "Yes" the search can't distinguish between normal gems and their vaal counterpart. 
