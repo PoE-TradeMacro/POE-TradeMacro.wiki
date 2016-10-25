@@ -1,6 +1,6 @@
 ####1. My shortcuts aren't working (except ctrl + c maybe), what's wrong? Panic! ####
 
-> You're probably executing/starting the wrong file. The only file to use is `Run.ahk` in the root directory. Nothing else.  
+> You're probably executing/starting the wrong file. The only file to use is `Run_Only_This.ahk` in the root directory. Nothing else.  
 > You can also try running it as administrator, this should be always the case though.
 
 #### 2. Do I have to edit the .ini file to change settings? #####
