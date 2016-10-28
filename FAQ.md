@@ -9,30 +9,26 @@
 
 #### 3. Can this script price `rare` items? ####
 
-> Not yet. Regarding normal/magic/rare items: So far it only considers the item name (Jewels and Flasks) or type (Amulet for example). The following important properties are also considered:
+> You can use the advanced search to choose the mods that should be considered. More is planned. Regarding default search and normal/magic/rare items: So far it only considers the item name (Jewels and Flasks) or type (Amulet for example). The following important properties are also considered:
 > - 5L/6L
 > - Item level if it has the highest item level needed for crafting (for example ">= 84" for armour pieces).
 > - Item sub type if it's a desired [crafting base](https://github.com/PoE-TradeMacro/POE-TradeMacro/blob/master/trade_data/crafting_bases.txt) (for example "Hubris Circlet") and has the proper item level.
 > - Enchantments and corrupted implicit mods.
 
-#### 4. Can't you just use the advanced search for uniques on rare items, too? ####
-
-> In theory, probably. Needs more work/time to implement though. No ETA on this, no promises. Help is always appreciated.
-
-#### 5. How does searching `uniques` work? ####
+#### 4. How does searching `uniques` work? ####
 
 > `Ctrl + d`: Item name, sockets and links (if 5L/6L) are used. The results have the same corruption state as your item (No/Yes). We also take the item levels needed to 5s/6s an item into consideration. For example excluding items below iLvl 50 if yours is 50+ on Body Armour and 2H bases. 
 
 > `Ctrl + alt + d`: In addition to the above you can select the items mods which can have variable rolls and set their min-/max-values. You can also select enchantments and corrupted implicit mods (those are being ignored in the default search).
 
-#### 6. How does searching `gems` work? ####
+#### 5. How does searching `gems` work? ####
 
 > - The results have the same corruption state as your gem (No/Yes).
 > - If the gem level is 16 or higher, the level is included as min-level. This can be customized by changing the `GemLevel` setting.
 > - If your gem has quality it is inluded as min-quality and max-quality (exact match). This can be changed to a range (`min-quality = gemQuality - x` and `max-quality = gemQuality + x`) by editing the `GemQualityRange` setting.   
 
 
-#### 7. How does searching `corrupted` items work in general? ####
+#### 6. How does searching `corrupted` items work in general? ####
 
 > The search only looks for items with the same state as yours (No/Yes) unless you override this logic with the `Corrupted` and `CorruptedOverride` options in the settings menu. Using this forces the search to always use the selected state.   
 
