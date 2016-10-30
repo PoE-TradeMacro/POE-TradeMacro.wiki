@@ -33,3 +33,5 @@
 > The search only looks for items with the same state as yours (No/Yes) unless you override this logic with the `Corrupted` and `CorruptedOverride` options in the settings menu. Using this forces the search to always use the selected state.   
 
 > **Warning**: If you use "Either" or "Yes" the search can't distinguish between normal gems and their vaal counterpart. 
+
+> If your unique item is fully linked and corrupted and has 3/4 max-sockets the search looks only for fully linked items. This can be disabled in the settings menu.
