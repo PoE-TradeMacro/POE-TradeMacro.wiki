@@ -24,3 +24,4 @@ These settings can be changed by editing `trade_config.ini` or (**preferred**) b
 |OpenUrlsOnEmptyItem | Shortcuts that open a url in your browser work also whitout hovering over an item. |
 |BuyoutOnly | Enables/Disables buyout only for searches on poe.trade website|
 |ForceMaxLinks | Use max links in corrupted unique item search if yours is fully socketed/linked | 
+|AlternativeCurrencySearch|Use poe.ninja to show currency history instead of poe.trade currency search|
