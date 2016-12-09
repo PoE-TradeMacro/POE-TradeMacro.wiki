@@ -3,11 +3,15 @@
 > You're probably executing/starting the wrong file. The only file to use is `Run_Only_This.ahk` in the root directory. Nothing else.  
 > You can also try running it as administrator, this should be always the case though.
 
-#### 2. Do I have to edit the .ini file to change settings? #####
+####2. The script can't find any items (no results), what's wrong? ####
+
+> There could be many reasons like poe.trade being down but the first thing you should try is using `Run_only_this.ahk` in case you're using `Run_without_Admin_Elevation.ahk`, especially on Win 10. If that doesn't help and you can use the poe.trade website without any problem see if you can find an [open issue](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues) for your problem or report it. 
+
+#### 3. Do I have to edit the .ini file to change settings? #####
 
 > No, you can right-click the scripts icon in your system tray and select "PoE Item Info Settings" to edit both PoE-ItemInfos and PoE-TradeMacros settings.
 
-#### 3. Can this script price `rare` items? ####
+#### 4. Can this script price `rare` items? ####
 
 > You can use the advanced search to choose the mods that should be considered. More is planned. Regarding default search and normal/magic/rare items: So far it only considers the item name (Jewels and Flasks) or type (Amulet for example). The following important properties are also considered:
 > - 5L/6L
@@ -15,20 +19,20 @@
 > - Item sub type if it's a desired [crafting base](https://github.com/PoE-TradeMacro/POE-TradeMacro/blob/master/trade_data/crafting_bases.txt) (for example "Hubris Circlet") and has the proper item level.
 > - Enchantments and corrupted implicit mods.
 
-#### 4. How does searching `uniques` work? ####
+#### 5. How does searching `uniques` work? ####
 
 > `Ctrl + d`: Item name, sockets and links (if 5L/6L) are used. The results have the same corruption state as your item (No/Yes). We also take the item levels needed to 5s/6s an item into consideration. For example excluding items below iLvl 50 if yours is 50+ on Body Armour and 2H bases. 
 
 > `Ctrl + alt + d`: In addition to the above you can select the items mods which can have variable rolls and set their min-/max-values. You can also select enchantments and corrupted implicit mods (those are being ignored in the default search).
 
-#### 5. How does searching `gems` work? ####
+#### 6. How does searching `gems` work? ####
 
 > - The results have the same corruption state as your gem (No/Yes).
 > - If the gem level is 16 or higher, the level is included as min-level. This can be customized by changing the `GemLevel` setting.
 > - If your gem has quality it is inluded as min-quality and max-quality (exact match). This can be changed to a range (`min-quality = gemQuality - x` and `max-quality = gemQuality + x`) by editing the `GemQualityRange` setting.   
 
 
-#### 6. How does searching `corrupted` items work in general? ####
+#### 7. How does searching `corrupted` items work in general? ####
 
 > The search only looks for items with the same state as yours (No/Yes) unless you override this logic with the `Corrupted` and `CorruptedOverride` options in the settings menu. Using this forces the search to always use the selected state.   
 
