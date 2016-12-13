@@ -42,7 +42,7 @@
 
 #### 8. How can I run this script on windows startup/shortcut/batch file?
 
-> I heard about some people having problems running the script directly at startup for example via shortcut in the startup folder. One solution to this is using a batch-script (.bat) with the following contents:
+> I heard about some people having problems running the script directly at startup for example via shortcut in the startup folder. One solution to this is using a batch-script (.bat) with the following contents and executing it at startup:
 ````
 cd /D "C:\Full\Path\To\Script\PoE-TradeMacro"
 start Run_Only_This.ahk
