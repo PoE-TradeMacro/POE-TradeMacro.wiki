@@ -39,3 +39,11 @@
 > **Warning**: If you use "Either" or "Yes" the search can't distinguish between normal gems and their vaal counterpart. 
 
 > If your unique item is fully linked and corrupted and has 3/4 max-sockets the search looks only for fully linked items. This can be disabled in the settings menu.
+
+#### 8. How can I run this script on windows startup/shortcut/batch file?
+
+> I heard about some people having problems running the script directly at startup for example via shortcut in the startup folder. One solution to this is using a batch-script (.bat) with the following contents:
+````
+cd /D "C:\Full\Path\To\Script\PoE-TradeMacro"
+start Run_Only_This.ahk
+````
