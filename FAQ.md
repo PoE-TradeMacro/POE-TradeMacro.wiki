@@ -6,6 +6,8 @@
 > 2. Check that your IE security settings aren't low/disabled.
 > 3. Don't use any proxies, this can cause failing the bypass.
 
+> The macro doesn't use any browser for it's searches, it simply pretends to be one. In this case that's Internet Explorer/Edge because it's the easiest to get cookies from.
+
 ####2. My shortcuts aren't working (except ctrl + c maybe), what's wrong? Panic! ####
 
 > You're probably executing/starting the wrong file. The only file to use is `Run_Only_This.ahk` in the root directory. Nothing else.  
