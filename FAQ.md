@@ -1,6 +1,7 @@
 ####1. Cloudflare Bypass (Cookies) issues ####
 
-> The macro gives you quite a lot of feedback on what you can do to resolve issues.
+> The macro gives you quite a lot of feedback on what you can do to resolve issues.  
+
 > 1. Delete your Internet Explorer/Edge cookies.
 > 2. Check that your IE security settings aren't low/disabled.
 > 3. Don't use any proxies, this can cause failing the bypass.
