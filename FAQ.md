@@ -26,7 +26,7 @@
 
 ####5. The script can't find any items (no results), what's wrong? ####
 
-> There could be many reasons like poe.trade being down but the first thing you should try is using `Run_only_this.ahk` in case you're using `Run_without_Admin_Elevation.ahk`, especially on Win 10. If that doesn't help and you can use the poe.trade website without any problem see if you can find an [open issue](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues) for your problem or report it. 
+> There could be many reasons like poe.trade being down but the first thing you should try is using `Run_only_this.ahk` in case you're using `Run_without_Admin_Elevation.ahk`, especially on Win 10. If that doesn't help and you can use the poe.trade website without any problem see if you can find an [open issue](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues) for your problem or report it. Could also be related to the CloudFlare protection, see #1.
 
 ####6. Do I have to edit the .ini file to change settings? #####
 
