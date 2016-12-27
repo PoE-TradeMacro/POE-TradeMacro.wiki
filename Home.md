@@ -13,3 +13,5 @@ Never completely trust any price checking tool. Inform yourself about what this 
 [Go to: Options](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/Options)
 
 [Go to: Troubleshooting](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/Troubleshooting)
+
+[Go to: Cookie retrieval](https://github.com/PoE-TradeMacro/POE-TradeMacro/wiki/Cookie-retrieval)
