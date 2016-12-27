@@ -3,4 +3,5 @@
 + [FAQ](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/FAQ)
 + [Options](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/Options)
 + [Troubleshooting](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/Troubleshooting)
-+ [Data](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/Data)
++ [Cookie retrieval](https://github.com/PoE-TradeMacro/POE-TradeMacro/wiki/Cookie-retrieval)
++ [Data](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/Dat
