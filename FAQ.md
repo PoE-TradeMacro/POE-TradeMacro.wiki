@@ -4,7 +4,7 @@
 
 > 1. Delete your Internet Explorer/Edge cookies (the script can do this for you).
 > 2. Check that your IE security settings aren't low/disabled.
-> 3. Try repeating starting the script a few times if the bypass fails. 
+> 3. Try repeatedly starting the script a few times if the bypass fails. 
 > 4. Don't use any proxies, this can cause failing the bypass.
 > 5. Open the settings menu (right-click sytem tray icon) to manually set your cookies (you'll have to refresh them from time to time).
 
