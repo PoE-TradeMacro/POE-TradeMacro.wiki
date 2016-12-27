@@ -2,9 +2,11 @@
 
 > The macro gives you quite a lot of feedback on what you can do to resolve issues.  
 
-> 1. Delete your Internet Explorer/Edge cookies.
+> 1. Delete your Internet Explorer/Edge cookies (the script can do this for you).
 > 2. Check that your IE security settings aren't low/disabled.
-> 3. Don't use any proxies, this can cause failing the bypass.
+> 3. Try repeating starting the script a few times if the bypass fails. 
+> 4. Don't use any proxies, this can cause failing the bypass.
+> 5. Open the settings menu (right-click sytem tray icon) to manually set your cookies (you'll have to refresh them from time to time).
 
 > The macro doesn't use any browser for it's searches, it simply pretends to be one. In this case that's Internet Explorer/Edge because it's the easiest to get cookies from.
 
