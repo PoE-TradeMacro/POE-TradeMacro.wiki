@@ -1,5 +1,5 @@
-You only have to do this if you don't want to use the automatic cookie retrieval, this is optional.
-
+You only have to do this if you don't want to use the automatic cookie retrieval, this is optional.  
+[Take a look at the FAQ.](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/FAQ)  
 How to retrieve the user-agent and cookies to bypass poe.trades CloudFlare protection:
 
 ###Firefox
