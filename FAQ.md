@@ -9,6 +9,8 @@
 > 5. Open the settings menu (right-click sytem tray icon) to manually set your cookies (you'll have to refresh them from time to time).
 > 6. You can also try disabling IE's protected mode. [Win 7](http://www.sevenforums.com/tutorials/63141-internet-explorer-protected-mode-turn-off.html), [IE10 and IE11](https://www.eightforums.com/tutorials/31977-internet-explorer-enhanced-protected-mode-turn-off.html).
 
+>Be sure to check if the macro actually works for you despite failing the test connection.
+
 > The macro doesn't use any browser for it's searches, it simply pretends to be one. In this case that's Internet Explorer/Edge because it's the easiest to get cookies from.
 
 ####2. My shortcuts aren't working (except ctrl + c maybe), what's wrong? Panic! ####
