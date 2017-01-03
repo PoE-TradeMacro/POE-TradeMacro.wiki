@@ -11,7 +11,7 @@
 > **7.** You can also try disabling IE's protected mode. [Win 7](http://www.sevenforums.com/tutorials/63141-internet-explorer-protected-mode-turn-off.html), [IE10 and IE11](https://www.eightforums.com/tutorials/31977-internet-explorer-enhanced-protected-mode-turn-off.html).   
 > **8.** Temporarily disable your Antivirus Software to make sure it's not interfering. If it does try adding the TradeMacro folder to the whitelist.   
 
-> **9.** TradeMacro uses [WinHTTPRequest 5.1](https://msdn.microsoft.com/de-de/library/windows/desktop/aa384106(v=vs.85).aspx) to connect to poe.trade/Github. WinHTTP has it's own proxy settings, the default settings don't use any proxy server but this could be changed on your system. You can check this by opening a [windows console window](http://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and executing:   
+> **9.** TradeMacro uses [WinHTTPRequest 5.1](https://msdn.microsoft.com/de-de/library/windows/desktop/aa384106(v=vs.85).aspx) to connect to poe.trade/Github. WinHTTP has it's own [proxy settings](https://technet.microsoft.com/de-de/library/cc731131(v=ws.10).aspx), the default settings don't use any proxy server but this could have been changed on your system. You can check this by opening a [windows console window](http://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and executing:   
 `netsh winhttp show proxy`   
 If this lists any proxy servers instead of "DirectAccess (no proxy server)" you can [reset this proxy](http://superuser.com/questions/558070/how-to-turn-off-winhttp-proxy).
 
