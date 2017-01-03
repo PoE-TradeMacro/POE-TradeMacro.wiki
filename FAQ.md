@@ -7,7 +7,7 @@
 > 3. Try repeatedly starting the script a few times if the bypass fails. 
 > 4. Don't use any proxies, this can cause failing the bypass.
 > 5. Open the settings menu (right-click sytem tray icon) to manually set your cookies (you'll have to refresh them from time to time).
-> 6. Make sure to enable "Scripting" in IE ([How to](https://support.microsoft.com/en-us/kb/3135465)).
+> 6. Make sure to enable "Scripting" in IE and maybe add poe.trade to "Trusted Sites"([How to](https://support.microsoft.com/en-us/kb/3135465)).
 > 7. You can also try disabling IE's protected mode. [Win 7](http://www.sevenforums.com/tutorials/63141-internet-explorer-protected-mode-turn-off.html), [IE10 and IE11](https://www.eightforums.com/tutorials/31977-internet-explorer-enhanced-protected-mode-turn-off.html).
 
 >Be sure to check if the macro actually works for you despite failing the test connection.
