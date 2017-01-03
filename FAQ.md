@@ -12,6 +12,7 @@
 >Be sure to check if the macro actually works for you despite failing the test connection.
 
 > The macro doesn't use any browser for it's searches, it simply pretends to be one. In this case that's Internet Explorer/Edge because it's the easiest to get cookies from.
+>There is currently no support for other browser's since reading those cookies is far more complicated. All browsers cookies are different, so comparing them is useless. Your chrome cookies being different than the automatically retrieved IE cookies is normal and doesn't cause any issues.
 
 ####2. My shortcuts aren't working (except ctrl + c maybe), what's wrong? Panic! ####
 
