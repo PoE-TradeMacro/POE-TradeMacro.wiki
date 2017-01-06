@@ -1,6 +1,6 @@
 ####1. Cloudflare Bypass (Cookies) issues ####
 
-> The macro gives you quite a lot of feedback on what you can do to resolve issues.  
+> The macro gives you quite a lot of feedback on what you can do to resolve issues. It's possible that this will not be relevant, depending on if poe.trade has cloudflare protection enabled or not.
 
 > **1.** Delete your Internet Explorer/Edge cookies (the script can do this for you).   
 > **2.** Check that your IE security settings aren't low/disabled.   
