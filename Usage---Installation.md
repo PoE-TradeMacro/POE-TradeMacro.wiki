@@ -14,7 +14,7 @@
 |---	|---	|
 | ctrl+c      | See item info (via PoE-ItemInfo). 
 | ctrl+d      | Search item on poe.trade.
-| ctrl+alt+d  | Advanced item search. 
+| ctrl+alt+d  | Advanced item search (select mods). 
 | ctrl+i      | Opens a text input where you can type an item name to search for.
 | ctrl+w      | Open the items wiki page. 
 | ctrl+q      | Open the item search on poe.trade instead of showing a tooltip with results.
