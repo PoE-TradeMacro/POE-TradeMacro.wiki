@@ -19,6 +19,7 @@
 | ctrl+w      | Open the items wiki page. 
 | ctrl+q      | Open the item search on poe.trade instead of showing a tooltip with results.
 | ctrl+e      | Show item age (own listed items if account name is specified in settings).
+| ctrl+l      | Switch leagues.
 
 ####Additional Macros####
 
