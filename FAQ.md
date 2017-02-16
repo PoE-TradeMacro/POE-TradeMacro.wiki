@@ -1,4 +1,10 @@
-####1. Cloudflare Bypass (Cookies) issues ####
+####1. How does updating the config files/AdditionalMacros work? ####
+
+With version 2.0.0 those files were moved to the `WindowsUserFolder\Documents\PoE-TradeMacro` (varies slightly depending on OS version). When you start the script it checks if these files exists in the user folder and if there were any changes made to those files compared to the last script-version. If that's the case these files are backed up and replaced with the updated files.
+
+This means you won't have to do anything when using/installing a newer version unless the update made changes to them (unlikely, not impossible).
+
+####2. Cloudflare Bypass (Cookies) issues ####
 
 > It's possible that poe.trade doesn't use CloudFlare protection. The test at script start to check this can give a false positive if the request takes too long. The script should work nonetheless in this case, simply ignore the error message.
 
@@ -22,29 +28,29 @@ If this lists any proxy servers instead of "DirectAccess (no proxy server)" you 
 > The macro doesn't use any browser for it's searches, it simply pretends to be one. In this case that's Internet Explorer/Edge because it's the easiest to get cookies from.
 >There is currently no support for other browser's since reading those cookies is far more complicated. All browsers cookies are different, so comparing them is useless. Your chrome cookies being different than the automatically retrieved IE cookies is normal and doesn't cause any issues.
 
-####2. My shortcuts aren't working (except ctrl + c maybe), what's wrong? Panic! ####
+####3. My shortcuts aren't working (except ctrl + c maybe), what's wrong? Panic! ####
 
 > You're probably executing/starting the wrong file. The only file to use is `Run_Only_This.ahk` in the root directory. Nothing else.  
 > You can also try running it as administrator, this should be always the case though.
 
-####3. Error: Call to nonexistent function ####
+####4. Error: Call to nonexistent function ####
 
 > Specificially: GuiAddGroupBox...
 
 > This error can be related to starting the script by using the [Windows File Explorer Quick Access](http://www.howtogeek.com/219936/how-to-disable-quick-access-in-file-explorer-on-windows-10/). Starting it via other ways or by a shortcut to the script (using quick access) should work though.
 
-####4. Error "The application failed to initialize properly (0xc0000142)"
+####5. Error "The application failed to initialize properly (0xc0000142)"
 > It's possible that you're missing the Visual C++ Redistributables (after a fresh Windows installation for example).
 
-####5. The script can't find any items (no results), what's wrong? ####
+####6. The script can't find any items (no results), what's wrong? ####
 
 > There could be many reasons like poe.trade being down but the first thing you should try is using `Run_only_this.ahk` in case you're using `Run_without_Admin_Elevation.ahk`, especially on Win 10. If that doesn't help and you can use the poe.trade website without any problem see if you can find an [open issue](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues) for your problem or report it. Could also be related to the CloudFlare protection, see #1.
 
-####6. Do I have to edit the .ini file to change settings? #####
+####7. Do I have to edit the .ini file to change settings? #####
 
 > No, you can right-click the scripts icon in your system tray and select "PoE Item Info Settings" to edit both PoE-ItemInfos and PoE-TradeMacros settings.
 
-####7. Can this script price `rare` items? ####
+####8. Can this script price `rare` items? ####
 
 > You can use the advanced search to choose the mods that should be considered. More is planned. Regarding default search and normal/magic/rare items: So far it only considers the item name (Jewels and Flasks) or type (Amulet for example). The following important properties are also considered:
 > - 5L/6L
@@ -52,20 +58,20 @@ If this lists any proxy servers instead of "DirectAccess (no proxy server)" you 
 > - Item sub type if it's a desired [crafting base](https://github.com/PoE-TradeMacro/POE-TradeMacro/blob/master/trade_data/crafting_bases.txt) (for example "Hubris Circlet") and has the proper item level.
 > - Enchantments and corrupted implicit mods.
 
-####8. How does searching `uniques` work? ####
+####9. How does searching `uniques` work? ####
 
 > `Ctrl + d`: Item name, sockets and links (if 5L/6L) are used. The results have the same corruption state as your item (No/Yes). We also take the item levels needed to 5s/6s an item into consideration. For example excluding items below iLvl 50 if yours is 50+ on Body Armour and 2H bases. 
 
 > `Ctrl + alt + d`: In addition to the above you can select the items mods which can have variable rolls and set their min-/max-values. You can also select enchantments and corrupted implicit mods (those are being ignored in the default search).
 
-####9. How does searching `gems` work? ####
+####10. How does searching `gems` work? ####
 
 > - The results have the same corruption state as your gem (No/Yes).
 > - If the gem level is 16 or higher, the level is included as min-level. This can be customized by changing the `GemLevel` setting.
 > - If your gem has quality it is inluded as min-quality and max-quality (exact match). This can be changed to a range (`min-quality = gemQuality - x` and `max-quality = gemQuality + x`) by editing the `GemQualityRange` setting.   
 
 
-####10. How does searching `corrupted` items work in general? ####
+####11. How does searching `corrupted` items work in general? ####
 
 > The search only looks for items with the same state as yours (No/Yes) unless you override this logic with the `Corrupted` and `CorruptedOverride` options in the settings menu. Using this forces the search to always use the selected state.   
 
