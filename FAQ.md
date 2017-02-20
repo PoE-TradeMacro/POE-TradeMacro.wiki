@@ -30,7 +30,7 @@ If this lists any proxy servers instead of "DirectAccess (no proxy server)" you 
 
 ####3. My shortcuts aren't working (except ctrl + c maybe), what's wrong? Panic! ####
 
-> You're probably executing/starting the wrong file. The only file to use is `Run_Only_This.ahk` in the root directory. Nothing else.  
+> You're probably executing/starting the wrong file. The only file to use is `Run_TradeMacro.ahk` in the root directory. Nothing else.  
 > You can also try running it as administrator, this should be always the case though.
 
 ####4. Error: Call to nonexistent function ####
@@ -44,7 +44,7 @@ If this lists any proxy servers instead of "DirectAccess (no proxy server)" you 
 
 ####6. The script can't find any items (no results), what's wrong? ####
 
-> There could be many reasons like poe.trade being down but the first thing you should try is using `Run_only_this.ahk` in case you're using `Run_without_Admin_Elevation.ahk`, especially on Win 10. If that doesn't help and you can use the poe.trade website without any problem see if you can find an [open issue](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues) for your problem or report it. Could also be related to the CloudFlare protection, see #1.
+> There could be many reasons like poe.trade being down but the first thing you should try is using `Run_only_this.ahk` in case you're using `Run_TradeMacro_no_Admin_Elevation.ahk`, especially on Win 10. If that doesn't help and you can use the poe.trade website without any problem see if you can find an [open issue](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues) for your problem or report it. Could also be related to the CloudFlare protection, see #1.
 
 ####7. Do I have to edit the .ini file to change settings? #####
 
@@ -84,5 +84,5 @@ If this lists any proxy servers instead of "DirectAccess (no proxy server)" you 
 > I heard about some people having problems running the script directly at startup for example via shortcut in the startup folder. One solution to this is using a batch-script (.bat) with the following contents and executing it at startup:
 ````
 cd /D "C:\Full\Path\To\Script\PoE-TradeMacro"
-start Run_Only_This.ahk
+start Run_TradeMacro.ahk
 ````
