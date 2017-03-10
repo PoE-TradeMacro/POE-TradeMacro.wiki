@@ -24,3 +24,5 @@
 ####Additional Macros####
 
 `AdditionalMacros.txt` allows you to add your own macros to be included in the script or to use some of the already created macros. Simply remove the comment by deleting the `;` in front of a line.
+
+You can edit/open this file by right clicking the TradeMacro system tray icon and selecting `open -> AdditionalMacros.txt`
