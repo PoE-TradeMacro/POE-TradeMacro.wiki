@@ -44,7 +44,8 @@ If this lists any proxy servers instead of "DirectAccess (no proxy server)" you 
 
 ####6. The script can't find any items (no results), what's wrong? ####
 
-> There could be many reasons like poe.trade being down but the first thing you should try is using `Run_only_this.ahk` in case you're using `Run_TradeMacro_no_Admin_Elevation.ahk`, especially on Win 10. If that doesn't help and you can use the poe.trade website without any problem see if you can find an [open issue](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues) for your problem or report it. Could also be related to the CloudFlare protection, see #1.
+> There could be many reasons like poe.trade being down but the first thing you should try is using `Run_only_this.ahk` in case you're using `Run_TradeMacro_no_Admin_Elevation.ahk`, especially on Win 10. If that doesn't help and you can use the poe.trade website without any problem see if you can find an [open issue](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues) for your problem or report it. Could also be related to the CloudFlare protection, see #1. 
+> There's a connection test script `resources\tests\Test_WinHttpRequest.ahk`, it may be able to show your issue. Using the 32bit version of AHK instead of the 64bit and vice versa could also resolve your issues.
 
 ####7. Do I have to edit the .ini file to change settings? #####
 
