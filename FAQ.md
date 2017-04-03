@@ -89,7 +89,18 @@ cd /D "C:\Full\Path\To\Script\PoE-TradeMacro"
 start Run_TradeMacro.ahk
 ````
 
-#### 12. Searching poe.trade causes AHK to become temporarily unresponsive
+#### 12. Where is the "no admin elevation" run script?
+
+> It was removed and replaced with a commandline argument, you can still run the script without elevation: 
+- By making a windows shortcut to `Run_TradeMacro.ahk`, right-clicking it and editing it's target field and adding `-noelevation` at the end.  
+![](http://i.imgur.com/THGSE1U.jpg)
+- By starting `Run_TradeMacro.ahk` via a batch script (or whatever language you want), for example:
+````
+cd /D "C:\Full\Path\To\Script\PoE-TradeMacro" -noelevation
+start Run_TradeMacro.ahk
+````
+
+#### 13. Searching poe.trade causes AHK to become temporarily unresponsive
 Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/291#issuecomment-288561595)
 > Just wanted to follow up with what I found. After some testing and profiling I noticed that anything using Windows DNS resolution was taking a long time, and it seems like the reason was because of an issue with some changes that were made to the way DNS resolution happens when you have multiple interfaces. A number of IPv6 lookups were failing or returning the wrong information (likely due to a VPN connection I have) and resulting in timeouts and failed connections. To solve the issue, I disabled IPv6 completely on the interface and disabled "smart" DNS resolution.
 
