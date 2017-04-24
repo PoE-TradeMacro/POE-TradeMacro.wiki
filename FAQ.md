@@ -112,4 +112,5 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 >https://superuser.com/questions/969171/multihomed-windows-10-dns-resolution-timeouts
 
 #### 14. The item highlighting feature translates quotation marks followed by vowels to special characters like `ë` or is missing the closing quotation mark
-> That's probably an issue with your keyboard layout having so-called ["dead keys"](https://en.wikipedia.org/wiki/Dead_key). You can edit `AdditionalMacros.txt` in your user folder to change this features behavior. The function has a few paramaters that you can change from `true` to `false`, what each parameter does is described in AdditionalMacros.txt. One of these parameters enables a dead key workaround.
+> That's probably an issue with your keyboard layout having so-called ["dead keys"](https://en.wikipedia.org/wiki/Dead_key). You can edit `AdditionalMacros.txt` in your user folder to change this features behavior. The function has a few paramaters that you can change from `true` to `false`, what each parameter does is described in AdditionalMacros.txt. One of these parameters enables a dead key workaround.    
+> You can also follow @BirMa's advice and try this solution from [issue #351](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/351#issuecomment-296755597). 
