@@ -1,4 +1,4 @@
-Take me to [anchor](#anchor)
+Take me to [anchor](#nr2-1)
 #### [1. How does updating the config files/AdditionalMacros work?](#nr1) ####
 
 > With version 2.0.0 those files were moved to the `WindowsUserFolder\Documents\PoE-TradeMacro` (varies slightly depending on OS version). When you start the script it checks if these files exists in the user folder and if there were any changes made to those files compared to the last script-version. If that's the case these files are backed up and replaced with the updated files.
