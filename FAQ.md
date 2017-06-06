@@ -23,6 +23,13 @@
 `netsh winhttp show proxy`   
 If this lists any proxy servers instead of "DirectAccess (no proxy server)" you can [reset this proxy](http://superuser.com/questions/558070/how-to-turn-off-winhttp-proxy).
 
+> **10.** It's very possible that poe.trade doesn't really use cloudflare protection and this error message is a false positive. Cloudflare protection was used once for a short time and never since then.   
+You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the files in the folder `resources\tests\tests_temp`. The first file is the downloaded Github API page containing some information about TradeMacro releases. The other two files contain the results of the downloaded poe.trade pages (or at least the result of trying to download them via WinHttp). The contents should be the same as when you right click poe.trade in your browser and select to show the pages source code. If you can find  the string `cloudflare` instead, the macro downloaded the cloudflare redirect page. Something went wrong.    
+>
+> There a two known issues causing this, related to problems between your router and poe.trade:    
+> - Using a custom DNS server instead of having it set to `Obtain DNS Server address automatically`. Checking and changing this is easy, [Win7](https://www.lifewire.com/how-to-change-dns-servers-in-windows-7-2626271) / [Win8 and 10](https://www.lifewire.com/how-to-change-dns-servers-in-windows-2626242).
+> - One other user from the middle east has this cloudflare issue occuring frequently but not always. Using a VPN like [hide.me](https://hide.me/en/software/windows) and connecting from the Netherlands fixed his issue. This of course is no good permanent solution unless you're paying for your VPN. But it shows that some server on your way to poe.trade causes this issue. It may be possible to use [WinMTR](https://www.pathofexile.com/forum/view-thread/361292) to identify this server by comparing the servers at times when it works and when it doesn't.
+
 >Be sure to check if the macro actually works for you despite failing the test connection.
 
 > The macro doesn't use any browser for it's searches, it simply pretends to be one. In this case that's Internet Explorer/Edge because it's the easiest to get cookies from.
