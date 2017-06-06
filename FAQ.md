@@ -28,9 +28,9 @@ You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the fil
 >
 > There a two known issues causing this, related to problems between your router and poe.trade:    
 > - Using a custom DNS server instead of having it set to `Obtain DNS Server address automatically`. Checking and changing this is easy, [Win7](https://www.lifewire.com/how-to-change-dns-servers-in-windows-7-2626271) / [Win8 and 10](https://www.lifewire.com/how-to-change-dns-servers-in-windows-2626242).
-> - One other user from the middle east has this cloudflare issue occuring frequently but not always. Using a VPN like [hide.me](https://hide.me/en/software/windows) and connecting from the Netherlands fixed his issue. This of course is no good permanent solution unless you're paying for your VPN. But it shows that some server on your way to poe.trade causes this issue. It may be possible to use [WinMTR](https://www.pathofexile.com/forum/view-thread/361292) to identify this server by comparing the servers at times when it works and when it doesn't.
+> - One other user from the middle east has this cloudflare issue occuring frequently but not always. Using a VPN like [hide.me](https://hide.me/en/software/windows) and connecting from the Netherlands fixed his issue. This of course is not a good permanent solution unless you're paying for your VPN. But it shows that some server on your way to poe.trade causes this issue. It may be possible to use [WinMTR](https://www.pathofexile.com/forum/view-thread/361292) to identify this server by comparing the servers at times when it works and when it doesn't.
 
->Be sure to check if the macro actually works for you despite failing the test connection.
+> Be sure to check if the macro actually works for you despite failing the test connection.
 
 > The macro doesn't use any browser for it's searches, it simply pretends to be one. In this case that's Internet Explorer/Edge because it's the easiest to get cookies from.
 >There is currently no support for other browser's since reading those cookies is far more complicated. All browsers cookies are different, so comparing them is useless. Your chrome cookies being different than the automatically retrieved IE cookies is normal and doesn't cause any issues.
