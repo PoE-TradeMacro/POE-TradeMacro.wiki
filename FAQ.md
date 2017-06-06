@@ -11,7 +11,7 @@ Take me to [anchor](#anchor)
 
 > The macro gives you quite a lot of feedback on what you can do to resolve issues. It's possible that this will not be relevant, depending on if poe.trade has cloudflare protection enabled or not.
 
-> **[1.](#nr2-1)** Delete your Internet Explorer/Edge cookies (the script can do this for you).   
+> <a name="nr2-1"></a>**[1.](#nr2-1)** Delete your Internet Explorer/Edge cookies (the script can do this for you).   
 > **[2.](#nr2-2)** Check that your IE security settings aren't low/disabled.   
 > **[3.](#nr2-3)** Try repeatedly starting the script a few times if the bypass fails.    
 > **[4.](#nr2-4)** Don't use any proxies, this can cause failing the bypass.   
