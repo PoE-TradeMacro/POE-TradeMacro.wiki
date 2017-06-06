@@ -1,10 +1,10 @@
-#### 1. How does updating the config files/AdditionalMacros work? ####
+#### [1. How does updating the config files/AdditionalMacros work?](#nr1) ####
 
 > With version 2.0.0 those files were moved to the `WindowsUserFolder\Documents\PoE-TradeMacro` (varies slightly depending on OS version). When you start the script it checks if these files exists in the user folder and if there were any changes made to those files compared to the last script-version. If that's the case these files are backed up and replaced with the updated files.
 
 > This means you won't have to do anything when using/installing a newer version unless the update made changes to them (unlikely, not impossible).
 
-#### 2. Cloudflare Bypass (Cookies) issues ####
+#### [2. Cloudflare Bypass (Cookies) issues](#nr2) ####
 
 > It's possible that poe.trade doesn't use CloudFlare protection. The test at script start to check this can give a false positive if the request takes too long. The script should work nonetheless in this case, simply ignore the error message.
 
@@ -35,31 +35,31 @@ You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the fil
 > The macro doesn't use any browser for it's searches, it simply pretends to be one. In this case that's Internet Explorer/Edge because it's the easiest to get cookies from.
 >There is currently no support for other browser's since reading those cookies is far more complicated. All browsers cookies are different, so comparing them is useless. Your chrome cookies being different than the automatically retrieved IE cookies is normal and doesn't cause any issues.
 
-#### 3. My shortcuts aren't working (except ctrl + c maybe), what's wrong? Panic! ####
+#### [3. My shortcuts aren't working (except ctrl + c maybe), what's wrong? Panic!](#nr3) ####
 
 > You're probably executing/starting the wrong file. The only file to use is `Run_TradeMacro.ahk` in the root directory. Nothing else.  
 > You can also try running it as administrator, this should be always the case though.
 
-#### 4. Error: Call to nonexistent function ####
+#### [4. Error: Call to nonexistent function](#nr4) ####
 
 > Specificially: GuiAddGroupBox...
 
 > This error can be related to starting the script by using the [Windows File Explorer Quick Access](http://www.howtogeek.com/219936/how-to-disable-quick-access-in-file-explorer-on-windows-10/). Starting it via other ways or by a shortcut to the script (using quick access) should work though.
 
-#### 5. Error "The application failed to initialize properly (0xc0000142)"
+#### [5. Error "The application failed to initialize properly (0xc0000142)"](#nr5)
 > It's possible that you're missing the Visual C++ Redistributables (after a fresh Windows installation for example).
 
-#### 6. The script can't find any items (no results), what's wrong? ####
+#### [6. The script can't find any items (no results), what's wrong?](#nr6) ####
 
 > There could be many reasons like poe.trade being down but the first thing you should try is using `Run_only_this.ahk` in case you're using `Run_TradeMacro_no_Admin_Elevation.ahk`, especially on Win 10. If that doesn't help and you can use the poe.trade website without any problem see if you can find an [open issue](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues) for your problem or report it. Could also be related to the CloudFlare protection, see #1. 
 
 > There's a connection test script `resources\tests\Test_WinHttpRequest.ahk`, it may be able to show your issue. Using the 32bit version of AHK instead of the 64bit and vice versa could also resolve your issues.
 
-#### 7. Do I have to edit the .ini file to change settings? #####
+#### [7. Do I have to edit the .ini file to change settings?](#nr7) ####
 
 > No, you can right-click the scripts icon in your system tray and select "PoE Item Info Settings" to edit both PoE-ItemInfos and PoE-TradeMacros settings.
 
-#### 8. Can this script price `rare` items? ####
+#### [8. Can this script price `rare` items?](#nr8) ####
 
 > You can use the advanced search to choose the mods that should be considered. More is planned. Regarding default search and normal/magic/rare items: So far it only considers the item name (Jewels and Flasks) or type (Amulet for example). The following important properties are also considered:
 > - 5L/6L
@@ -67,20 +67,20 @@ You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the fil
 > - Item sub type if it's a desired [crafting base](https://github.com/PoE-TradeMacro/POE-TradeMacro/blob/master/trade_data/crafting_bases.txt) (for example "Hubris Circlet") and has the proper item level.
 > - Enchantments and corrupted implicit mods.
 
-#### 9. How does searching `uniques` work? ####
+#### [9. How does searching `uniques` work?](#nr9) ####
 
 > `Ctrl + d`: Item name, sockets and links (if 5L/6L) are used. The results have the same corruption state as your item (No/Yes). We also take the item levels needed to 5s/6s an item into consideration. For example excluding items below iLvl 50 if yours is 50+ on Body Armour and 2H bases. 
 
 > `Ctrl + alt + d`: In addition to the above you can select the items mods which can have variable rolls and set their min-/max-values. You can also select enchantments and corrupted implicit mods (those are being ignored in the default search).
 
-#### 10. How does searching `gems` work? ####
+#### [10. How does searching `gems` work?](#nr10) ####
 
 > - The results have the same corruption state as your gem (No/Yes).
 > - If the gem level is 16 or higher, the level is included as min-level. This can be customized by changing the `GemLevel` setting.
 > - If your gem has quality it is inluded as min-quality and max-quality (exact match). This can be changed to a range (`min-quality = gemQuality - x` and `max-quality = gemQuality + x`) by editing the `GemQualityRange` setting.   
 
 
-#### 11. How does searching `corrupted` items work in general? ####
+#### [11. How does searching `corrupted` items work in general?](#nr11) ####
 
 > The search only looks for items with the same state as yours (No/Yes) unless you override this logic with the `Corrupted` and `CorruptedOverride` options in the settings menu. Using this forces the search to always use the selected state.   
 
@@ -88,7 +88,7 @@ You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the fil
 
 > If your unique item is fully linked and corrupted and has 3/4 max-sockets the search looks only for fully linked items. This can be disabled in the settings menu.
 
-#### 11. How can I run this script on windows startup/shortcut/batch file?
+#### [12. How can I run this script on windows startup/shortcut/batch file?](#nr12)
 
 > I heard about some people having problems running the script directly at startup for example via shortcut in the startup folder. One solution to this is using a batch-script (.bat) with the following contents and executing it at startup:
 ````
@@ -96,7 +96,7 @@ cd /D "C:\Full\Path\To\Script\PoE-TradeMacro"
 start Run_TradeMacro.ahk
 ````
 
-#### 12. Where is the "no admin elevation" run script?
+#### [13. Where is the "no admin elevation" run script?](#nr13)
 
 > It was removed and replaced with a commandline argument, you can still run the script without elevation: 
 - By making a windows shortcut to `Run_TradeMacro.ahk`, right-clicking it and editing it's target field and adding `-noelevation` at the end.  
@@ -107,7 +107,7 @@ cd /D "C:\Full\Path\To\Script\PoE-TradeMacro" -noelevation
 start Run_TradeMacro.ahk
 ````
 
-#### 13. Searching poe.trade causes AHK to become temporarily unresponsive
+#### [14. Searching poe.trade causes AHK to become temporarily unresponsive](#nr14)
 Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/291#issuecomment-288561595)
 > Just wanted to follow up with what I found. After some testing and profiling I noticed that anything using Windows DNS resolution was taking a long time, and it seems like the reason was because of an issue with some changes that were made to the way DNS resolution happens when you have multiple interfaces. A number of IPv6 lookups were failing or returning the wrong information (likely due to a VPN connection I have) and resulting in timeouts and failed connections. To solve the issue, I disabled IPv6 completely on the interface and disabled "smart" DNS resolution.
 
@@ -118,6 +118,6 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 >https://support.microsoft.com/en-us/help/929852/how-to-disable-ipv6-or-its-components-in-windows    
 >https://superuser.com/questions/969171/multihomed-windows-10-dns-resolution-timeouts
 
-#### 14. The tooltips are hidden behind the game window
+#### [15. The tooltips are hidden behind the game window](#nr15)
 
 >This issue is very likely related to the Windows Creator Update. In this cause you should be able to solve it by following this [guide](http://www.windowscentral.com/how-disable-and-remove-game-bar-windows-10-creators-update) **upto and including** disabling Game Monitoring and quickly rebooting. While I'll try to find a better solution I can't guarantee to have any success.
