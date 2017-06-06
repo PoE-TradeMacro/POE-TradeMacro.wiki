@@ -120,4 +120,6 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 
 #### [15. The tooltips are hidden behind the game window](#nr15)
 
->This issue is very likely related to the Windows Creator Update. In this cause you should be able to solve it by following this [guide](http://www.windowscentral.com/how-disable-and-remove-game-bar-windows-10-creators-update) **upto and including** disabling Game Monitoring and quickly rebooting. While I'll try to find a better solution I can't guarantee to have any success.
+>This issue is very likely related to the Windows Creator Update. In this cause you should be able to solve it by following this [guide](http://www.windowscentral.com/how-disable-and-remove-game-bar-windows-10-creators-update) **upto and including** disabling Game Monitoring and quickly rebooting. While I'll try to find a better solution I can't guarantee to have any success.    
+
+[create an anchor](#anchors-in-markdown)
