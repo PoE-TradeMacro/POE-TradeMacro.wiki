@@ -26,3 +26,19 @@
 `AdditionalMacros.txt` allows you to add your own macros to be included in the script or to use some of the already created macros. Simply remove the comment by deleting the `;` in front of a line.
 
 You can edit/open this file by right clicking the TradeMacro system tray icon and selecting `open -> AdditionalMacros.txt`
+
+#### Commandline arguments ####
+
+TradeMacro supports passing arguments to the run script. There are multiple ways to do this:
+- By making a windows shortcut to `Run_TradeMacro.ahk`, right-clicking it, editing it's target field and adding for example `-noelevation` at the end.  
+![](http://i.imgur.com/THGSE1U.jpg)
+- By starting `Run_TradeMacro.ahk` via a batch script (or whatever language you want), for example:
+````
+cd /D "C:\Full\Path\To\Script\PoE-TradeMacro" 
+start Run_TradeMacro.ahk -noelevation
+````
+
+|Argument|Description|
+|---	|---	|
+| -noelevation | Skips elevating the script to use admin rights (not recommended). |
+| -nosplash | Skips the splash texts shown while starting the script.|
