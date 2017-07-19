@@ -105,8 +105,8 @@ start Run_TradeMacro.ahk
 ![](http://i.imgur.com/THGSE1U.jpg)
 - By starting `Run_TradeMacro.ahk` via a batch script (or whatever language you want), for example:
 ````
-cd /D "C:\Full\Path\To\Script\PoE-TradeMacro" -noelevation
-start Run_TradeMacro.ahk
+cd /D "C:\Full\Path\To\Script\PoE-TradeMacro" 
+start Run_TradeMacro.ahk -noelevation
 ````
 
 #### [14. Searching poe.trade causes AHK to become temporarily unresponsive](#nr14)
