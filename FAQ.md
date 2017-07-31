@@ -4,12 +4,12 @@
 
 > This means you won't have to do anything when using/installing a newer version unless the update made changes to them (unlikely, not impossible).
 
-#### [2. Cloudflare Bypass (Cookies) issues](#nr2) ####
+#### [2. Cloudflare Bypass (Cookies) issues, can't connect to poe.trade](#nr2) ####
 
 > It's possible that poe.trade doesn't use CloudFlare protection. The test at script start to check this can give a false positive if the request takes too long. The script should work nonetheless in this case, simply ignore the error message.
-
+>
 > The macro gives you quite a lot of feedback on what you can do to resolve issues. It's possible that this will not be relevant, depending on if poe.trade has cloudflare protection enabled or not.
-
+>
 > <a name="nr2-1"></a>**[1.](#nr2-1)** Delete your Internet Explorer/Edge cookies (the script can do this for you).   
 > <a name="nr2-2"></a>**[2.](#nr2-2)** Check that your IE security settings aren't low/disabled.   
 > <a name="nr2-3"></a>**[3.](#nr2-3)** Try repeatedly starting the script a few times if the bypass fails.    
@@ -18,22 +18,21 @@
 > <a name="nr2-6"></a>**[6.](#nr2-6)** Make sure to enable "Scripting" in IE and maybe add poe.trade to "Trusted Sites"([How to](https://support.microsoft.com/en-us/kb/3135465)).   
 > <a name="nr2-7"></a>**[7.](#nr2-7)** You can also try disabling IE's protected mode. [Win 7](http://www.sevenforums.com/tutorials/63141-internet-explorer-protected-mode-turn-off.html), [IE10 and IE11](https://www.eightforums.com/tutorials/31977-internet-explorer-enhanced-protected-mode-turn-off.html).   
 > <a name="nr2-8"></a>**[8.](#nr2-8)** Temporarily disable your Antivirus Software to make sure it's not interfering. If it does try adding the TradeMacro folder to the whitelist.   
-
-> <a name="nr2-9"></a>**[9.](#nr2-9)** TradeMacro uses [WinHTTPRequest 5.1](https://msdn.microsoft.com/de-de/library/windows/desktop/aa384106(v=vs.85).aspx) to connect to poe.trade/Github. WinHTTP has it's own [proxy settings](https://technet.microsoft.com/de-de/library/cc731131(v=ws.10).aspx), the default settings don't use any proxy server but this could have been changed on your system. You can check this by opening a [windows console window](http://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and executing:   
+>
+> <a name="nr2-9"></a>**[9.](#nr2-9)** TradeMacro versions after 2.3.5 use [cURL](https://en.wikipedia.org/wiki/CURL) for all HTTP requests (poe.trade/Github), so the following information is irrelevant for them. Versions up to 2.3.6 use [WinHTTPRequest 5.1](https://msdn.microsoft.com/de-de/library/windows/desktop/aa384106(v=vs.85).aspx) instead. WinHTTP has it's own [proxy settings](https://technet.microsoft.com/de-de/library/cc731131(v=ws.10).aspx), the default settings don't use any proxy server but this could have been changed on your system. You can check this by opening a [windows console window](http://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and executing:   
 `netsh winhttp show proxy`   
 If this lists any proxy servers instead of "DirectAccess (no proxy server)" you can [reset this proxy](http://superuser.com/questions/558070/how-to-turn-off-winhttp-proxy).
-
+>
 > <a name="nr2-10"></a>**[10.](#nr2-10)** It's very possible that poe.trade doesn't really use cloudflare protection and this error message is a false positive. Cloudflare protection was used once world-wide but is currently only used for a few certain regions.
 You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the files in the folder `resources\tests\tests_temp`. The first file is the downloaded Github API page containing some information about TradeMacro releases. The other two files contain the results of the downloaded poe.trade pages (or at least the result of trying to download them via WinHttp). The contents should be the same as when you right click poe.trade in your browser and select to show the pages source code. If you can find  the string `cloudflare` instead, the macro downloaded the cloudflare redirect page. Something went wrong.    
 >
 > There are two known issues causing this, related to problems between your router and poe.trade:    
 > - Using a custom DNS server instead of having it set to `Obtain DNS Server address automatically`. Checking and changing this is easy, [Win7](https://www.lifewire.com/how-to-change-dns-servers-in-windows-7-2626271) / [Win8 and 10](https://www.lifewire.com/how-to-change-dns-servers-in-windows-2626242). In this case reset it to automatic retrieval.
 > - Some of the servers on your way to poe.trade are in a region that triggers CloudFlare protection, possibly with a Captcha challenge. In this case there may not be any known solution aside from using a VPN. If you're satisfied with using TradeMacro with limited functionality you can just ignore these issues. You'll still be able to use all searches that are opened directly in your Browser but you can't use searches that are displaying their results in a tooltip.
-> Using a VPN like [hide.me](https://hide.me/en/software/windows) and connecting from a different region can also solve this but it of course is not a good permanent solution unless you're paying for your VPN. But it shows that some server on your way to poe.trade causes this issue. It may be possible to use [WinMTR](https://www.pathofexile.com/forum/view-thread/361292) to identify this server by comparing the servers at times when it works and when it doesn't.
-
-
-> Be sure to check if the macro actually works for you despite failing the test connection.
-
+> Using a VPN like [hide.me](https://hide.me/en/software/windows) and connecting from a different region can also solve this but it of course is not a good permanent solution unless you're paying for your VPN. But it shows that some server on your way to poe.trade causes this issue. It may be possible to use [WinMTR](https://www.pathofexile.com/forum/view-thread/361292) to identify this server by comparing the servers at times when it works and when it doesn't.  
+> 
+> Be sure to check if the macro actually works for you despite failing the test connection.  
+&nbsp;  
 > The macro doesn't use any browser for it's searches, it simply pretends to be one. In this case that's Internet Explorer/Edge because it's the easiest to get cookies from.
 >There is currently no support for other browser's since reading those cookies is far more complicated. All browsers cookies are different, so comparing them is useless. Your chrome cookies being different than the automatically retrieved IE cookies is normal and doesn't cause any issues.
 
