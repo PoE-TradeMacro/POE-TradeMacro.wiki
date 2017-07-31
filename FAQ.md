@@ -5,6 +5,8 @@
 > This means you won't have to do anything when using/installing a newer version unless the update made changes to them (unlikely, not impossible).
 
 #### [2. Cloudflare Bypass (Cookies) issues, can't connect to poe.trade](#nr2) ####
+<details>
+    <summary>Expand information...</summary><p>
 
 > It's possible that poe.trade doesn't use CloudFlare protection. The test at script start to check this can give a false positive if the request takes too long. The script should work nonetheless in this case, simply ignore the error message.
 >
@@ -36,6 +38,7 @@ You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the fil
 &nbsp;  
 > The macro doesn't use any browser for it's searches, it simply pretends to be one. In this case that's Internet Explorer/Edge because it's the easiest to get cookies from.
 >There is currently no support for other browser's since reading those cookies is far more complicated. All browsers cookies are different, so comparing them is useless. Your chrome cookies being different than the automatically retrieved IE cookies is normal and doesn't cause any issues.
+ </p></details>
 
 #### [3. My shortcuts aren't working (except ctrl + c maybe), what's wrong? Panic!](#nr3) ####
 
