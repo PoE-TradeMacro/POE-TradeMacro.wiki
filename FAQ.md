@@ -21,7 +21,9 @@
 > <a name="nr2-7"></a>**[7.](#nr2-7)** You can also try disabling IE's protected mode. [Win 7](http://www.sevenforums.com/tutorials/63141-internet-explorer-protected-mode-turn-off.html), [IE10 and IE11](https://www.eightforums.com/tutorials/31977-internet-explorer-enhanced-protected-mode-turn-off.html).   
 > <a name="nr2-8"></a>**[8.](#nr2-8)** Temporarily disable your Antivirus Software to make sure it's not interfering. If it does try adding the TradeMacro folder to the whitelist. A possible reason for the following error messages is that `lib\curl.exe` is being blocked in some way:      
 > ![](http://i.imgur.com/7oisMYT.png)  
-> Try executing `<full path to TradeMacro>\lib\curl.exe -ILk poe.trade` in a windows terminal/console, it should return these response headers:   
+> Try executing `<full path to TradeMacro>\lib\curl.exe -ILk poe.trade` in a windows terminal/console. 
+> ![](http://i.imgur.com/eM6lEZS.png)  
+> It should return these response headers:   
 > ![](http://i.imgur.com/oZ4gsPH.png) 
 >
 > <a name="nr2-9"></a>**[9.](#nr2-9)** TradeMacro versions after 2.3.5 use [cURL](https://en.wikipedia.org/wiki/CURL) for all HTTP requests (poe.trade/Github), so the following information is irrelevant for them. Versions up to 2.3.6 use [WinHTTPRequest 5.1](https://msdn.microsoft.com/de-de/library/windows/desktop/aa384106(v=vs.85).aspx) instead. WinHTTP has it's own [proxy settings](https://technet.microsoft.com/de-de/library/cc731131(v=ws.10).aspx), the default settings don't use any proxy server but this could have been changed on your system. You can check this by opening a [windows console window](http://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and executing:   
