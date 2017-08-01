@@ -132,3 +132,7 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 #### [16. Error: Target label does not exist. Specifically: AM_AssignHotkeys](#nr16)
 
 > Try deleting `%USERPROFILE%\Documents\PoE-TradeMacro\AdditionalMacros.txt` and start the macro again.
+
+#### [17. PoE client crashes when using any search or ctrl +c (ItemInfo) on a specific item/MTX](#nr17)
+
+> Try using ctrl + c on the same item or MTX without running TradeMacro or ItemInfo, if it still happens your issue is related to the client itself, not to any macro. If you ever encounter this issue this is most likely the reason, since the macro shouldn't be able to crash the PoE client in any way.
