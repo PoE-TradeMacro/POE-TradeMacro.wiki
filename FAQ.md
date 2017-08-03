@@ -26,7 +26,7 @@
 > It should return these response headers:   
 > ![](http://i.imgur.com/oZ4gsPH.png) 
 >
-> <a name="nr2-9"></a>**[9.](#nr2-9)** TradeMacro versions after 2.3.5 use [cURL](https://en.wikipedia.org/wiki/CURL) for all HTTP requests (poe.trade/Github), so the following information is irrelevant for them. Versions up to 2.3.6 use [WinHTTPRequest 5.1](https://msdn.microsoft.com/de-de/library/windows/desktop/aa384106(v=vs.85).aspx) instead. WinHTTP has it's own [proxy settings](https://technet.microsoft.com/de-de/library/cc731131(v=ws.10).aspx), the default settings don't use any proxy server but this could have been changed on your system. You can check this by opening a [windows console window](http://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and executing:   
+> <a name="nr2-9"></a>**[9.](#nr2-9)** TradeMacro versions after 2.3.4 use [cURL](https://en.wikipedia.org/wiki/CURL) for all HTTP requests (poe.trade/Github), so the following information is irrelevant for them. Versions up to 2.3.6 use [WinHTTPRequest 5.1](https://msdn.microsoft.com/de-de/library/windows/desktop/aa384106(v=vs.85).aspx) instead. WinHTTP has it's own [proxy settings](https://technet.microsoft.com/de-de/library/cc731131(v=ws.10).aspx), the default settings don't use any proxy server but this could have been changed on your system. You can check this by opening a [windows console window](http://www.howtogeek.com/235101/10-ways-to-open-the-command-prompt-in-windows-10/) and executing:   
 `netsh winhttp show proxy`   
 If this lists any proxy servers instead of "DirectAccess (no proxy server)" you can [reset this proxy](http://superuser.com/questions/558070/how-to-turn-off-winhttp-proxy).
 >
