@@ -19,9 +19,9 @@
 > <a name="nr2-5"></a>**[5.](#nr2-5)** Open the settings menu (right-click sytem tray icon) to manually set your cookies (you'll have to refresh them from time to time).   
 > <a name="nr2-6"></a>**[6.](#nr2-6)** Make sure to enable "Scripting" in IE and maybe add poe.trade to "Trusted Sites"([How to](https://support.microsoft.com/en-us/kb/3135465)).   
 > <a name="nr2-7"></a>**[7.](#nr2-7)** You can also try disabling IE's protected mode. [Win 7](http://www.sevenforums.com/tutorials/63141-internet-explorer-protected-mode-turn-off.html), [IE10 and IE11](https://www.eightforums.com/tutorials/31977-internet-explorer-enhanced-protected-mode-turn-off.html).   
-> <a name="nr2-8"></a>**[8.](#nr2-8)** Temporarily disable your Antivirus Software to make sure it's not interfering. If it does try adding the TradeMacro folder to the whitelist. A possible reason for the following error messages is that `lib\curl.exe` is being blocked in some way:      
-> ![](http://i.imgur.com/7oisMYT.png)  
-> Try executing `<full path to TradeMacro>\lib\curl.exe -ILk poe.trade` in a windows terminal/console. 
+> <a name="nr2-8"></a>**[8.](#nr2-8)** Temporarily disable your Antivirus Software to make sure it's not interfering. If it does try adding the TradeMacro folder to the whitelist. A possible reason for the script not being ablo to connect to poe.trade is that `lib\curl.exe` is being blocked in some way:      
+> Try executing `resources\tests\curl_test.bat`, it generates a `resources\tests\tempOutput\outfile.txt` file. If you need to use cookies open the `.bat` file in a text editor, there are instructions inside. The outfile contents can hopefully show the issue at hand. 
+> For a quick simple test you can also try executing `<full path to TradeMacro>\lib\curl.exe -ILk poe.trade` in a windows terminal/console.    
 > ![](http://i.imgur.com/eM6lEZS.png)  
 > It should return these response headers:   
 > ![](http://i.imgur.com/oZ4gsPH.png) 
@@ -31,7 +31,7 @@
 If this lists any proxy servers instead of "DirectAccess (no proxy server)" you can [reset this proxy](http://superuser.com/questions/558070/how-to-turn-off-winhttp-proxy).
 >
 > <a name="nr2-10"></a>**[10.](#nr2-10)** It's very possible that poe.trade doesn't really use cloudflare protection and this error message is a false positive. Cloudflare protection was used once world-wide but is currently only used for a few certain regions.
-You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the files in the folder `resources\tests\tests_temp`. The first file is the downloaded Github API page containing some information about TradeMacro releases. The other two files contain the results of the downloaded poe.trade pages (or at least the result of trying to download them via WinHttp). The contents should be the same as when you right click poe.trade in your browser and select to show the pages source code. If you can find  the string `cloudflare` instead, the macro downloaded the cloudflare redirect page. Something went wrong.   
+You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the files in the folder `resources\tests\tests_temp` (or go back to #8, using cURL which is relevant after version 2.3.4, the listed reasons below can still be relevant though). The first file is the downloaded Github API page containing some information about TradeMacro releases. The other two files contain the results of the downloaded poe.trade pages (or at least the result of trying to download them via WinHttp). The contents should be the same as when you right click poe.trade in your browser and select to show the pages source code. If you can find  the string `cloudflare` instead, the macro downloaded the cloudflare redirect page. Something went wrong.   
 >
 > There are two known issues causing this, related to problems between your router and poe.trade:    
 > - Using a custom DNS server instead of having it set to `Obtain DNS Server address automatically`. Checking and changing this is easy, [Win7](https://www.lifewire.com/how-to-change-dns-servers-in-windows-7-2626271) / [Win8 and 10](https://www.lifewire.com/how-to-change-dns-servers-in-windows-2626242). In this case reset it to automatic retrieval.
