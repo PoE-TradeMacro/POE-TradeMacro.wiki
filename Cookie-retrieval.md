@@ -2,7 +2,7 @@ You only have to do this if you don't want to use the automatic cookie retrieval
 [Take a look at the FAQ.](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/FAQ)  
 How to retrieve the user-agent and cookies to bypass poe.trades CloudFlare protection:
 
-###Firefox
+### Firefox
 
 Go to [poe.trade](http://poe.trade) and open developer tools with `Ctrl + Shift + Q`, you may have to reload the page to see network information.
 
@@ -16,7 +16,7 @@ Copy the `User-Agent`.
 
 
 
-###Chrome
+### Chrome
 
 Go to [poe.trade](http://poe.trade) and open developer tools with `F12`. Navigate to the `Network` tab. You may have to reload the page to see network information.
 
