@@ -2,8 +2,8 @@
 
 | Hotkey/function name | Description |
 |-----|-----|
-| TogglePOEItemScript |  |
-| Minimize			|  |
+| TogglePOEItemScript | Winkey+D minimizes the active PoE window (PoE stays minimized this way). |
+| Minimize			| Ctrl+F fills search bars in the stash or vendor screens with the item's name or info you're hovering over.<br>Function parameters, change if needed or wanted:<br><ol><li>Use broader search terms, default = false. </li><li>Leave the search field after pasting the search terms, default = true.</li></ol> |
 | HighlightItems	|  |
 | HighlightItemsAlt	|  |
 | LookUpAffixes		|  |
