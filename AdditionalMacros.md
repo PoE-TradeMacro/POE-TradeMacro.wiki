@@ -22,7 +22,11 @@
 
 ### How does the script work / Editing the script
 
-Use the global variables to enable/disable hotkeys and set a key combination.        
+Use the global variables to enable/disable hotkeys and set a key combination.    
+Example (replace `on` with `off` and `Pause` with the hotkey of your liking) :
+```
+global AM_TogglePOEItemScript := ["on", "Pause"]
+```      
 																				  
 You can also add your own macros here, but adding your own files in the subfolder `CustomMacros\` is the more preferable solution. All files there will be appended.   
 Please make sure that any issues that you are experiencing aren't related to your own macros before reporting them.                                                        
