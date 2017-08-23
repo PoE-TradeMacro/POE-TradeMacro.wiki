@@ -20,7 +20,7 @@
 | SetAfkMessage		| Pastes a predefined afk message to your chat and marks "X" so you can type in the estimated time. |
 | AdvancedItemInfo	| Opens an item on pathof.info for an advanced affix breakdown. |
 
-### Editing the script
+### How does the script work / Editing the script
 
 Use the global variables to enable/disable hotkeys and set a key combination.        
 																				  
