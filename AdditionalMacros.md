@@ -1,22 +1,24 @@
 ### Hotkey/macro descriptions
 
-| Hotkey/function name | Description |
+| Hotkey / function name | Description |
 |-----|-----|
-| TogglePOEItemScript | Winkey+D minimizes the active PoE window (PoE stays minimized this way). |
-| Minimize			| Ctrl+F fills search bars in the stash or vendor screens with the item's name or info you're hovering over.<br>Function parameters, change if needed or wanted:<br><ol><li>Use broader search terms, default = false. </li><li>Leave the search field after pasting the search terms, default = true.</li></ol> |
-| HighlightItems	|  |
-| HighlightItemsAlt	|  |
-| LookUpAffixes		|  |
-| CloseScripts		|  |
-| KickYourself		|  |
-| Hideout			|  |
-| ScrollTabRight	|  |
-| ScrollTabLeft		|  |
-| SendCtrlC			|  |
-| Remaining			|  |
-| Join820			|  |
-| SetAfkMessage		|  |
-| AdvancedItemInfo	|  |
+| TogglePOEItemScript | Pause item parsing with the pause key (other macros remain). |
+| Minimize			| Winkey+D minimizes the active PoE window (PoE stays minimized this way). |
+| HighlightItems	| Ctrl+F fills search bars in the stash or vendor screens with the item's name or info you're hovering over.<br>Function parameters, change if needed or wanted:<br><ol><li>Use broader search terms, default = false. </li><li>Leave the search field after pasting the search terms, default = true.</li></ol> |
+| HighlightItemsAlt	| Ctrl+Alt+F uses much broader search terms for the highlight function. |
+| LookUpAffixes		| Opens poeaffix.net in your browser, navigating to the item that you're hovering over. |
+| CloseScripts		| Ctrl+Esc closes all running scripts specified by (and including) ItemInfo or TradeMacro. |
+| KickYourself		| Quickly leave a group by kicking yourself. Only works for one specific character name, which you have to edit in. |
+| Hideout			| Go to hideout with F5. |
+| ScrollTabRight	| Ctrl+scroll down scrolls through stash tabs rightward. |
+| ScrollTabLeft		| Ctrl+scroll up scrolls through stash tabs leftward. |
+| ScrollTabRightAlt	| Holding right mouse button+scroll down scrolls through stash tabs rightward |
+| ScrollTabLeftAlt	| Holding right mouse button+scroll up scrolls through stash tabs leftward. |
+| SendCtrlC			| Ctrl+right mouse button sends ctrl+c. |
+| Remaining			| Mobs remaining with F9. |
+| Join820			| Join a channel with F10, you can edit which one. |
+| SetAfkMessage		| Pastes a predefined afk message to your chat and marks "X" so you can type in the estimated time. |
+| AdvancedItemInfo	| Opens an item on pathof.info for an advanced affix breakdown. |
 
 ### Editing the script
 
