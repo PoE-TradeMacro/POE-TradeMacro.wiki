@@ -1,5 +1,22 @@
 ### Hotkey/macro descriptions
 
+| Hotkey/function name | Description |
+|-----|-----|
+| TogglePOEItemScript |  |
+| Minimize			|  |
+| HighlightItems	|  |
+| HighlightItemsAlt	|  |
+| LookUpAffixes		|  |
+| CloseScripts		|  |
+| KickYourself		|  |
+| Hideout			|  |
+| ScrollTabRight	|  |
+| ScrollTabLeft		|  |
+| SendCtrlC			|  |
+| Remaining			|  |
+| Join820			|  |
+| SetAfkMessage		|  |
+| AdvancedItemInfo	|  |
 
 ### Editing the script
 
