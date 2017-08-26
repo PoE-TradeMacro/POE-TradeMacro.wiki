@@ -22,7 +22,7 @@
 
 ### How does the script work / Editing the script
 
-`AdditionalMacros.txt` is saved in `%USERPROFILE%\PoE-TradeMacro\`, you can either navigate to this folder to edit the file or use TradeMAcros system tray icon context menu -> Edit -> Additional Macros.
+`AdditionalMacros.txt` is saved in `%USERPROFILE%\Documents\PoE-TradeMacro\`, you can either navigate to this folder to edit the file or use TradeMAcros system tray icon context menu -> Edit -> Additional Macros.
 
 Use the global variables to enable/disable hotkeys and set a key combination.    
 Example (replace `on` with `off` and `Pause` with the hotkey of your liking) :
