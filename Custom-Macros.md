@@ -21,7 +21,7 @@ Every hotkey assigned in AdditionalMacros will be assigned no matter if it's set
 
 #### Declaring a global variable for further use in your macros
 
-To avoid any conflicts with global variables defined elsewhere it is suggested to prefix your variable, for example `cm_`.
+To avoid any conflicts with global variables defined elsewhere it is suggested to prefix your variable, for example `cm`.
 
 ![](http://i.imgur.com/9m1o4ui.png)
 
