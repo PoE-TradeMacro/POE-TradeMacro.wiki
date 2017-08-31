@@ -25,19 +25,12 @@ _F4_ is already being used in the script but you want to use it for something el
 
 ![](http://i.imgur.com/jXfLI90.png)
 
-- First you have to create a label such as this, for example "CM_MyHotkey" (look at the end of this file for the example).
-				- Then you use the following code placed here inside this label:
-			
-				Hotkey, F4, CM_MyHotkey		
-		
-			Example of defining a global variable for further use in your macros:
-				- To avoid any conflicts with global variables defined elsewhere it is suggested to prefix your variable, for example "cm".
-			
-				global cmMyVar := false
-		
-		
-		Remember: All code that you want to be executed at script start has to be placed here.
-                                 
+#### Hotkey, created without the _Hotkey_ command
+
+Overwriting previously assigned hotkeys is not possible this way, resulting in a _"duplicate key"_ error if the hotkey was previosuly assigned.
+
+![](http://i.imgur.com/PtZkgWX.png)
+                                
 ---------------------------
 																				  
 AutoHotkey IDE's and Editor setups (NotePad++, Sublime, Vim):                                                                     
