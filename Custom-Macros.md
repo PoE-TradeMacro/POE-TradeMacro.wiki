@@ -33,7 +33,7 @@ _F4_ is already being used in the script but you want to use it for something el
 
 #### Hotkey, created without the _Hotkey_ command
 
-Overwriting previously assigned hotkeys is not possible this way, resulting in a _"duplicate key"_ error if the hotkey was previosuly assigned.
+Overwriting previously assigned hotkeys is not possible this way, resulting in a _"duplicate key"_ error.
 
 ![](http://i.imgur.com/PtZkgWX.png)
                                 
