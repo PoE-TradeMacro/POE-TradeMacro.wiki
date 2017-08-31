@@ -10,6 +10,33 @@ Labels can only be called in two ways. Via hotkey or from inside other labels/fu
 ### Assigning / reassigning hotkeys
 		
 Every hotkey assigned in AdditionalMacros will be assigned no matter if it's set to _ON_ or _OFF_. It simply won't be triggered if it's off. If you want to use one of those hotkeys for your own macro you have to reassign it via the [_Hotkey command_](ttps://autohotkey.com/docs/commands/Hotkey.htm). Use the `CM_ExecuteCustomMacrosCode_Label` label in the example file for this.
+
+### Examples
+
+#### Declaring a global variable for further use in your macros
+
+To avoid any conflicts with global variables defined elsewhere it is suggested to prefix your variable, for example `cm_`.
+
+![](http://i.imgur.com/9m1o4ui.png)
+
+#### Reassigning the _F4_ hotkey that is already assigned in AdditionalMacros
+
+_F4_ is already being used in the script but you want to use it for something else.
+
+![](http://i.imgur.com/jXfLI90.png)
+
+- First you have to create a label such as this, for example "CM_MyHotkey" (look at the end of this file for the example).
+				- Then you use the following code placed here inside this label:
+			
+				Hotkey, F4, CM_MyHotkey		
+		
+			Example of defining a global variable for further use in your macros:
+				- To avoid any conflicts with global variables defined elsewhere it is suggested to prefix your variable, for example "cm".
+			
+				global cmMyVar := false
+		
+		
+		Remember: All code that you want to be executed at script start has to be placed here.
                                  
 ---------------------------
 																				  
