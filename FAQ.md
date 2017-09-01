@@ -101,10 +101,10 @@ You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the fil
 #### [12. How can I run this script on windows startup/shortcut/batch file?](#nr12)
 
 > I heard about some people having problems running the script directly at startup for example via shortcut in the startup folder. One solution to this is using a batch-script (.bat) with the following contents and executing it at startup:
->````
+>```batch
 >cd /D "C:\Full\Path\To\Script\PoE-TradeMacro"
 >start Run_TradeMacro.ahk
->````
+>```
 
 #### [13. Where is the "no admin elevation" run script?](#nr13)
 
@@ -112,10 +112,10 @@ You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the fil
 > - By making a windows shortcut to `Run_TradeMacro.ahk`, right-clicking it and editing it's target field and adding `-noelevation` at the end.  
 > ![](http://i.imgur.com/THGSE1U.jpg)
 > - By starting `Run_TradeMacro.ahk` via a batch script (or whatever language you want), for example:
->````
+>```batch
 >cd /D "C:\Full\Path\To\Script\PoE-TradeMacro" 
 >start Run_TradeMacro.ahk -noelevation
->````
+>```
 
 #### [14. Searching poe.trade causes AHK to become temporarily unresponsive](#nr14)
 Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/291#issuecomment-288561595)
