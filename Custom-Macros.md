@@ -15,9 +15,6 @@ CM_MyHotkey:
 
 Return
 ```
-
-![](http://i.imgur.com/1PffFZm.png)
-
 **Remember**: All code that you want to be executed at script start has to be placed here. 
 
 ### Assigning / reassigning hotkeys
@@ -49,8 +46,6 @@ If (Opts.EnableAdditionalMacros) {
 }
 ```
 
-![](http://i.imgur.com/t8MB6DT.png)
-
 ### Examples
 
 #### Declaring a global variable for further use in your macros
@@ -63,8 +58,6 @@ CM_ExecuteCustomMacrosCode_Label:
 	global cmMyVar2 := "false"
 Return
 ```
-
-![](http://i.imgur.com/9m1o4ui.png)
 
 #### Reassigning the _F4_ hotkey that is already assigned in AdditionalMacros
 
@@ -80,8 +73,6 @@ CM_MyHotkey_Label:
 Return
 ```
 
-![](http://i.imgur.com/jXfLI90.png)
-
 #### Hotkey, created without the _Hotkey_ command
 
 Overwriting previously assigned hotkeys is not possible this way, resulting in a _"duplicate key"_ error.
@@ -93,8 +84,6 @@ Return
 
 F2::SendInput {Ctrl Down}{Enter}{Ctrl Up}Thx, have a nice day.{Enter}
 ```
-
-![](http://i.imgur.com/PtZkgWX.png)
                                 
 ---------------------------
 																				  
