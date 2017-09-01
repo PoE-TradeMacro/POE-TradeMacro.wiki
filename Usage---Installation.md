@@ -33,10 +33,10 @@ TradeMacro supports passing arguments to the run script. There are multiple ways
 - By making a windows shortcut to `Run_TradeMacro.ahk`, right-clicking it, editing it's target field and adding for example `-noelevation` at the end.  
 ![](http://i.imgur.com/THGSE1U.jpg)
 - By starting `Run_TradeMacro.ahk` via a batch script (or whatever language you want), for example:
-````
+```batch
 cd /D "C:\Full\Path\To\Script\PoE-TradeMacro" 
 start Run_TradeMacro.ahk -noelevation
-````
+```
 
 |Argument|Description|
 |---	|---	|
