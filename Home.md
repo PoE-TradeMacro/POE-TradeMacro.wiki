@@ -19,3 +19,5 @@ Never completely trust any price checking tool. Inform yourself about what this 
 [Go to: AdditionalMacros](https://github.com/PoE-TradeMacro/POE-TradeMacro/wiki/AdditionalMacros)
 
 [Go to: Custom Macros](https://github.com/PoE-TradeMacro/POE-TradeMacro/wiki/Custom-Macros)
+
+<a href="https://www.youtube.com/watch?v=D4l8ZOyCAbs" target="_blank">![](http://i.imgur.com/NPsBuJo.png)</a>
