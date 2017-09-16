@@ -139,3 +139,7 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 #### [17. PoE client crashes when using any search or ctrl +c (ItemInfo) on a specific item/MTX](#nr17)
 
 > Try using ctrl + c on the same item or MTX without running TradeMacro or ItemInfo, if it still happens your issue is related to the client itself, not to any macro. If you ever encounter this issue this is most likely the reason, since the macro shouldn't be able to crash the PoE client in any way.
+
+#### [18. The script uses a different browser than the systems default browser](#nr18)
+
+> This may be because the script has multiple ways to try determining the default browser, for example by using the one associated with `.html/.htm` files, which doesn't have to be your systems default browser.
