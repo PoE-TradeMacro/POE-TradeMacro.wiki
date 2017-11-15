@@ -20,7 +20,7 @@ Return
 ### Assigning / reassigning hotkeys
 		
 Every hotkey assigned in AdditionalMacros will be assigned no matter if it's set to _ON_ or _OFF_. It simply won't be triggered if it's off. If you want to use one of those hotkeys for your own macro you have to reassign it via the [_Hotkey command_](https://autohotkey.com/docs/commands/Hotkey.htm). Use the `CM_ExecuteCustomMacrosCode_Label` label in the example file for this.  
-Another way would be to edit `AdditionalMacros.txt` and comment the corresponding lines to prevent assigning these hotkeys in the first place, example:
+Another way would be to edit `AdditionalMacros.ahk` (at `<Main Macro Folder>\resources\ahk\`) and comment the corresponding lines to prevent assigning these hotkeys in the first place, example:
 
 ```autohotkey
 ; This option can be set in the settings menu (ItemInfo tab) to completely disable assigning AdditionalMacros hotkeys.
