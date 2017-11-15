@@ -16,21 +16,25 @@
 | ScrollTabLeftAlt	| Holding right mouse button+scroll up scrolls through stash tabs leftward. |
 | SendCtrlC			| Ctrl+right mouse button sends ctrl+c. |
 | Remaining			| Mobs remaining with F9. |
-| Join820			| Join a channel with F10, you can edit which one. |
 | SetAfkMessage		| Pastes a predefined afk message to your chat and marks "X" so you can type in the estimated time. |
 | AdvancedItemInfo	| Opens an item on pathof.info for an advanced affix breakdown. |
+| WhoisLastWhisper	| Uses the "/whois" chat command on the last person who whispered. |
+| JoinChannel		| Join a channel with F10, you can edit which one. |
 
 ### How does the script work / Editing the script
 
-`AdditionalMacros.txt` is saved in `%USERPROFILE%\Documents\PoE-TradeMacro\`, you can either navigate to this folder to edit the file or use TradeMacros system tray icon context menu -> Edit -> Additional Macros.
+`AdditionalMacros.ini` is saved in `%USERPROFILE%\Documents\PoE-TradeMacro\`, you can either navigate to this folder to edit the file or use TradeMacros system tray icon context menu -> Edit -> Additional Macros.
 
-Use the global variables to enable/disable hotkeys and set a key combination.    
-Example (replace `on` with `off` and `Pause` with the hotkey of your liking) :
+Each function has its own section with a description. 'State' `on` or `off` enables or disables a functionality, 'Hotkeys' manages which keys or key combinations are used. Some functions have more parameters. Example:
 ```
-global AM_TogglePOEItemScript := ["on", "Pause"]
+[AM_KickYourself]
+; Quickly leave a group by kicking yourself. Only works for one specific character name.
+State=off
+CharacterName=Input your character name here
+Hotkeys=F4
 ```      
-																				  
-You can also add your own macros here, but adding your own files in the subfolder `CustomMacros\` is the more preferable solution. All files there will be appended.   
+
+To add your own macros, use the subfolder `CustomMacros\`. All files there will be appended.   
 Please make sure that any issues that you are experiencing aren't related to your own macros before reporting them.                                                        
 For example, paste the line `^Space::SendInput {Enter}/oos{Enter}` in an `.ahk` file, place it in the CustomMacros folder and you have your macro ready. It's that easy.                                 
 																				  
