@@ -1,3 +1,5 @@
+OUTDATED!
+
 These settings can be changed by editing `config_trade.ini` or (**preferred**) by using the settings window. 
 
 > **Right-click the script icon in your system tray and select `PoE Item Info Settings` to open the settings window and to edit both `PoE-ItemInfos` and `PoE-TradeMacros` settings.**
