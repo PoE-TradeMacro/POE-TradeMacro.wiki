@@ -23,13 +23,14 @@
 
 ### How does the script work / Editing the script
 
-`AdditionalMacros.ini` is saved in `%USERPROFILE%\Documents\PoE-TradeMacro\`, you can either navigate to this folder to edit the file or use TradeMacros system tray icon context menu -> Edit -> Additional Macros.
+`AdditionalMacros.ini` is saved in `%USERPROFILE%\Documents\PoE-TradeMacro\`, you can navigate to this folder to edit the file or use TradeMacros system tray icon context menu -> Edit -> Additional Macros.
+The preferred solution is using the **Settings Menu** though, right click the system tray icon and select the menu entry for it.
 
-Each function has its own section with a description. 'State' `on` or `off` enables or disables a functionality, 'Hotkeys' manages which keys or key combinations are used. Some functions have more parameters. Example:
+Each function has its own section with a description. 'State' `1` (on) or `0` (off) enables or disables a functionality, 'Hotkeys' manages which keys or key combinations are used. Some functions have more parameters. Example:
 ```
 [AM_KickYourself]
 ; Quickly leave a group by kicking yourself. Only works for one specific character name.
-State=off
+State=0
 CharacterName=Input your character name here
 Hotkeys=F4
 ```      
