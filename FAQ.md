@@ -1,8 +1,9 @@
 #### [1. How does updating the config files/AdditionalMacros work?](#nr1) ####
 
-> With version 2.0.0 those files were moved to `<WindowsUserFolder>\Documents\PoE-TradeMacro` (varies slightly depending on OS version). When you start the script it checks if these files exists in the user folder and if there were any changes made to those files compared to the last script-version. If that's the case these files are backed up and replaced with the updated files.
+> With version 2.0.0 those files were moved to `<WindowsUserFolder>\Documents\PoE-TradeMacro` (varies slightly depending on OS version). When you start the script it checks if these files exists in the user folder and if there were any changes made to those files compared to the last script-version. If that's the case these files are updated without overwriting your settings. Before 3.6.0 those files were backed up and overwritten.
+ 
 >
-> This means you won't have to do anything when using/installing a newer version unless the update made changes to them (unlikely, not impossible).
+> This means you won't have to do anything when using/installing a newer version.
 
 #### [2. Cloudflare Bypass (Cookies) issues, can't connect to poe.trade](#nr2) ####
 <details>
