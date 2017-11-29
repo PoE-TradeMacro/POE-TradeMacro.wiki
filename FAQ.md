@@ -68,7 +68,7 @@ You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the fil
 
 #### [7. Do I have to edit the .ini file to change settings?](#nr7) ####
 
-> No, you can right-click the scripts icon in your system tray and select "PoE Item Info Settings" to edit both PoE-ItemInfos and PoE-TradeMacros settings.
+> No, you can right-click the scripts icon in your system tray and select "PoE Item Info Settings" to edit both PoE-ItemInfos/PoE-TradeMacros and AdditionalMacros settings.
 
 #### [8. Can this script price `rare` items?](#nr8) ####
 
@@ -133,9 +133,9 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 
 >This issue is very likely related to the Windows Creator Update. In this cause you should be able to solve it by following this [guide](http://www.windowscentral.com/how-disable-and-remove-game-bar-windows-10-creators-update) **up to and including** disabling Game Monitoring and quickly rebooting. While I'll try to find a better solution I can't guarantee to have any success.
 
-#### [16. Error: Target label does not exist. Specifically: AM_AssignHotkeys](#nr16)
+#### [16. Error: Target label does not exist. Specifically: AM_SomeLabelNameHere](#nr16)
 
-> Try deleting `%USERPROFILE%\Documents\PoE-TradeMacro\AdditionalMacros.txt` and start the macro again.
+> Try deleting `%USERPROFILE%\Documents\PoE-TradeMacro\AdditionalMacros.ini` and start the macro again.
 
 #### [17. PoE client crashes when using any search or ctrl +c (ItemInfo) on a specific item/MTX](#nr17)
 
