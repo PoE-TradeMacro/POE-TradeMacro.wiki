@@ -19,32 +19,7 @@ Return
 
 ### Assigning / reassigning hotkeys
 		
-Every hotkey assigned in AdditionalMacros will be assigned no matter if it's set to _ON_ or _OFF_. It simply won't be triggered if it's off. If you want to use one of those hotkeys for your own macro you have to reassign it via the [_Hotkey command_](https://autohotkey.com/docs/commands/Hotkey.htm). Use the `CM_ExecuteCustomMacrosCode_Label` label in the example file for this.  
-Another way would be to edit `AdditionalMacros.ahk` (at `<Main Macro Folder>\resources\ahk\`) and comment the corresponding lines to prevent assigning these hotkeys in the first place, example:
-
-```autohotkey
-; This option can be set in the settings menu (ItemInfo tab) to completely disable assigning AdditionalMacros hotkeys.
-If (Opts.EnableAdditionalMacros) {
-	Hotkey, % AM_TogglePOEItemScript[2]	, AM_TogglePOEItemScript_HKey	, % AM_TogglePOEItemScript[1]
-	Hotkey, % AM_Minimize[2]		, AM_Minimize_HKey		, % AM_Minimize[1]
-	Hotkey, % AM_HighlightItems[2]		, AM_HighlightItems_HKey	, % AM_HighlightItems[1]
-	Hotkey, % AM_HighlightItemsAlt[2]	, AM_HighlightItemsAlt_HKey	, % AM_HighlightItemsAlt[1]
-	;Hotkey, % AM_LookUpAffixes[2]		, AM_LookUpAffixes_HKey		, % AM_LookUpAffixes[1]
-	Hotkey, % AM_CloseScripts[2]		, AM_CloseScripts_HKey		, % AM_CloseScripts[1]
-	Hotkey, % AM_KickYourself[2]		, AM_KickYourself_HKey		, % AM_KickYourself[1]
-	Hotkey, % AM_Hideout[2]			, AM_Hideout_HKey		, % AM_Hideout[1]
-	Hotkey, % AM_ScrollTabRight[2]		, AM_ScrollTabRight_HKey	, % AM_ScrollTabRight[1]
-	Hotkey, % AM_ScrollTabLeft[2]		, AM_ScrollTabLeft_HKey		, % AM_ScrollTabLeft[1]
-	;Hotkey, % AM_ScrollTabRight[3]		, AM_ScrollTabRightAlt_HKey	, % AM_ScrollTabRight[1]
-	Hotkey, % AM_ScrollTabLeft[3]		, AM_ScrollTabLeftAlt_HKey	, % AM_ScrollTabLeft[1]
-	Hotkey, % AM_SendCtrlC[2]		, AM_SendCtrlC_HKey		, % AM_SendCtrlC[1]
-	Hotkey, % AM_Remaining[2]		, AM_Remaining_HKey		, % AM_Remaining[1]
-	Hotkey, % AM_JoinGlobal820[2]		, AM_JoinGlobal820_HKey		, % AM_JoinGlobal820[1]
-	Hotkey, % AM_SetAfkMessage[2]		, AM_SetAfkMessage_HKey		, % AM_SetAfkMessage[1]
-	Hotkey, % AM_AdvancedItemInfo[2]	, AM_AdvancedItemInfo_HKey	, % AM_AdvancedItemInfo[1]
-	Hotkey, % AM_WhoisLastWhisper[2]	, AM_WhoisLastWhisper_HKey	, % AM_WhoisLastWhisper[1]
-}
-```
+Every hotkey assigned in AdditionalMacros will be assigned no matter if it's set to _ON_ or _OFF_. It simply won't be triggered if it's off. If you want to use one of those hotkeys for your own macro you have to reassign it via the [_Hotkey command_](https://autohotkey.com/docs/commands/Hotkey.htm). Use the `CM_ExecuteCustomMacrosCode_Label` label in the example file for this. 
 
 ### Examples
 
