@@ -11,7 +11,7 @@ This label is called `CM_ExecuteCustomMacrosCode_Label`:
 
 ```autohotkey
 ; Label gets executed by AdditionalMacros at script start.
-CM_MyHotkey:
+CM_ExecuteCustomMacrosCode_Label:
 
 Return
 ```
