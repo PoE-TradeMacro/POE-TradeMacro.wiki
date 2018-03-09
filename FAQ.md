@@ -72,7 +72,9 @@ You can run `resources\tests\Test_WinHttpRequest.ahk` and take a look at the fil
 
 #### [8. Can this script price `rare` items?](#nr8) ####
 
-> You can use the advanced search to choose the mods that should be considered. More is planned. Regarding default search and normal/magic/rare items: So far it only considers the item name (Jewels and Flasks) or type (Amulet for example). The following important properties are also considered:
+> You can use the advanced search to choose the mods that should be considered. 
+> Regarding default search and normal/magic/rare items: 
+> The item is sent to poeprices.info to use their pricing using machine-learning algorithms, you'll have to decide for yourself whether the results are good enough and "trustwhorty" for you. Otherwise if you disable this pricing in the settings the default search only considers the item name (Jewels and Flasks) or type (Amulet for example). The following important properties are also considered:
 > - 5L/6L
 > - Item level if it has the highest item level needed for crafting (for example ">= 84" for armour pieces).
 > - Item sub type if it's a desired [crafting base](https://github.com/PoE-TradeMacro/POE-TradeMacro/blob/master/trade_data/crafting_bases.txt) (for example "Hubris Circlet") and has the proper item level.
@@ -144,3 +146,7 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 #### [18. The script uses a different browser than the systems default browser](#nr18)
 
 > This may be because the script has multiple ways to try determining the default browser, for example by using the one associated with `.html/.htm` files, which doesn't have to be your systems default browser.
+
+#### [19. Parsing the currency data from poe.ninja is failing constantly](#nr18)
+
+> Check if you can reach the poe.ninja website first. If that works, confirm the TradeMacro error message, open the settings menu by right clicking the system tray icon and selecting the corresponding option and look for the "League" setting there. It is possible that the saved value was somehow messed up, changing the league to a different one or selecting one if the field is empty may fix the issue. If this doesn't help look for further support.
