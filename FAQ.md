@@ -12,6 +12,7 @@
 > It's possible that poe.trade doesn't use CloudFlare protection. The test at script start to check this can give a false positive if the request takes too long. The script should work nonetheless in this case, simply ignore the error message.
 >
 > The macro gives you quite a lot of feedback on what you can do to resolve issues. It's possible that this will not be relevant, depending on if poe.trade has cloudflare protection enabled or not.
+> Also, please make sure not to use a cellular hotspot (via your mobile phone), this isn't a guaranteed cause for such an issue but can be one.
 >
 > <a name="nr2-1"></a>**[1.](#nr2-1)** Delete your Internet Explorer/Edge cookies (the script can do this for you).   
 > <a name="nr2-2"></a>**[2.](#nr2-2)** Check that your IE security settings aren't low/disabled.   
