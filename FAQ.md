@@ -149,6 +149,10 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 
 > This may be because the script has multiple ways to try determining the default browser, for example by using the one associated with `.html/.htm` files, which doesn't have to be your systems default browser.
 
-#### [19. Parsing the currency data from poe.ninja is failing constantly](#nr18)
+#### [19. Parsing the currency data from poe.ninja is failing constantly](#nr19)
 
 > Check if you can reach the poe.ninja website first. If that works, confirm the TradeMacro error message, open the settings menu by right clicking the system tray icon and selecting the corresponding option and look for the "League" setting there. It is possible that the saved value was somehow messed up, changing the league to a different one or selecting one if the field is empty may fix the issue. If this doesn't help look for further support.
+
+#### [20. Critical permission error](#nr20)
+
+> The script is not able to write files to the user folder, this issue is most likely related to your Security Suite/Antivirus Software preventing Autohotkey to write to your "protected" folders. In this case you have create an exception for Autohotkey. Example for BitDefender by [Cano-G](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/685#issuecomment-374000498).
