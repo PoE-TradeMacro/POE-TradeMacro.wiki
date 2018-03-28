@@ -140,7 +140,7 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 #### [16. Error: Target label does not exist.](#nr16)
 
 > ##### CM_ExecuteCustomMacrosCode_Label
-> Check if `%USERPROFILE%\Documents\PoE-TradeMacro\CustomMacros\customMacros_example.txt` exists and is not empty. If it#s missing/empty or if in doubt copy the default template file from `<TradeMacro Folder>\resources\default_UserFiles\CustomMacros\customMacros_example_dontOverwrite.txt` to the user folder while renaming it.
+> Check if `%USERPROFILE%\Documents\PoE-TradeMacro\CustomMacros\customMacros_example.txt` exists and is not empty. If it's missing/empty or if in doubt copy the default template file from `<TM Folder>\resources\default_UserFiles\CustomMacros\customMacros_example_dontOverwrite.txt` to the user folder while renaming it.
 
 > ##### AM_SomeLabelNameHere
 > Try deleting `%USERPROFILE%\Documents\PoE-TradeMacro\AdditionalMacros.ini` and start the macro again.  
@@ -160,6 +160,6 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 > Check if you can reach the poe.ninja website first. If that works, confirm the TradeMacro error message, open the settings menu by right clicking the system tray icon and selecting the corresponding option and look for the "League" setting there. It is possible that the saved value was somehow messed up, changing the league to a different one or selecting one if the field is empty may fix the issue. If this doesn't help look for further support.
 
 #### [20. Critical permission error](#nr20)
-> ##### Can also be applicable to "Error : target label does not exist".
+> ##### Can also be applicable to "Error : target label does not exist" issues.
 
 > The script is not able to write files to the user folder, this issue is most likely related to your Security Suite/Antivirus Software preventing Autohotkey to write to your "protected" folders. In this case you have create an exception for Autohotkey. Example for BitDefender by [Cano-G](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/685#issuecomment-374000498).
