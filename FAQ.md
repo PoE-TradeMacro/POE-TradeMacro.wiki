@@ -137,9 +137,15 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 
 >This issue is very likely related to the Windows Creator Update. In this cause you should be able to solve it by following this [guide](http://www.windowscentral.com/how-disable-and-remove-game-bar-windows-10-creators-update) **up to and including** disabling Game Monitoring and quickly rebooting. While I'll try to find a better solution I can't guarantee to have any success.
 
-#### [16. Error: Target label does not exist. Specifically: AM_SomeLabelNameHere](#nr16)
+#### [16. Error: Target label does not exist.](#nr16)
 
-> Try deleting `%USERPROFILE%\Documents\PoE-TradeMacro\AdditionalMacros.ini` and start the macro again.
+> ##### CM_ExecuteCustomMacrosCode_Label
+> Check if `%USERPROFILE%\Documents\PoE-TradeMacro\CustomMacros\customMacros_example.txt` exists and is not empty. If it#s missing/empty or if in doubt copy the default template file from `<TradeMacro Folder>\resources\default_UserFiles\CustomMacros\customMacros_example_dontOverwrite.txt` to the user folder while renaming it.
+
+> ##### AM_SomeLabelNameHere
+> Try deleting `%USERPROFILE%\Documents\PoE-TradeMacro\AdditionalMacros.ini` and start the macro again.  
+
+> Also refer to [#20](https://github.com/POE-TradeMacro/POE-TradeMacro/wiki/FAQ#20-critical-permission-error)
 
 #### [17. PoE client crashes when using any search or ctrl +c (ItemInfo) on a specific item/MTX](#nr17)
 
@@ -154,5 +160,6 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 > Check if you can reach the poe.ninja website first. If that works, confirm the TradeMacro error message, open the settings menu by right clicking the system tray icon and selecting the corresponding option and look for the "League" setting there. It is possible that the saved value was somehow messed up, changing the league to a different one or selecting one if the field is empty may fix the issue. If this doesn't help look for further support.
 
 #### [20. Critical permission error](#nr20)
+> ##### Can also be applicable to "Error : target label does not exist".
 
 > The script is not able to write files to the user folder, this issue is most likely related to your Security Suite/Antivirus Software preventing Autohotkey to write to your "protected" folders. In this case you have create an exception for Autohotkey. Example for BitDefender by [Cano-G](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/685#issuecomment-374000498).
