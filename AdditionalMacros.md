@@ -24,17 +24,7 @@
 
 ### How does the script work / Editing the script
 
-`AdditionalMacros.ini` is saved in `%USERPROFILE%\Documents\PoE-TradeMacro\`, you can navigate to this folder to edit the file or use TradeMacros system tray icon context menu -> Edit -> Additional Macros.
-The preferred solution is using the **Settings Menu** though, right click the system tray icon and select the menu entry for it.
-
-Each function has its own section with a description. 'State' `1` (on) or `0` (off) enables or disables a functionality, 'Hotkeys' manages which keys or key combinations are used. Some functions have more parameters. Example:
-```
-[AM_KickYourself]
-; Quickly leave a group by kicking yourself. Only works for one specific character name.
-State=0
-CharacterName=Input your character name here
-Hotkeys=F4
-```      
+The Additional Macros script shouldn't be edited.
 
 To add your own macros, use the subfolder `CustomMacros\`. All files there will be appended.   
 Please make sure that any issues that you are experiencing aren't related to your own macros before reporting them.                                                        
