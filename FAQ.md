@@ -163,3 +163,6 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 > ##### Can also be applicable to "Error : target label does not exist" issues.
 
 > The script is not able to write files to the user folder, this issue is most likely related to your Security Suite/Antivirus Software preventing Autohotkey to write to your "protected" folders. In this case you have create an exception for Autohotkey. Example for BitDefender by [Cano-G](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/685#issuecomment-374000498).
+
+#### [21. Additional Macros hotkeys aren't working or can't be set via menu](#nr21)
+> Delete %Userprofile%\Documents\PoE-TradeMacro\AdditionalMacros.ini and restart the macro.
