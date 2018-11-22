@@ -17,7 +17,7 @@
 | SendCtrlC			| `Ctrl+right mouse button` sends ctrl+c. |
 | Remaining			| Mobs remaining with `F9`. |
 | SetAfkMessage		| `F11` to paste a predefined afk message to your chat and mark "X" so you can type in the estimated time. |
-| AdvancedItemInfo	| `Ctrl+alt+c` to open an item on pathof.info for an advanced affix breakdown. |
+| AdvItemFilterPreview	| `Ctrl+alt+c` Parses your current loot filter (if a custom filter is being used) and shows a highlighting preview for our item, including information about the mathcing filter rule  |
 | WhoisLastWhisper	| `Ctrl+alt+enter` to uss the "/whois" chat command on the last person who whispered. |
 | JoinChannel		| Join a channel with `F10`, you can edit which one. |
 | OpenOnPoEAntiquary	| Use `ctrl+alt+a` to open an item on http://poe-antiquary.xyz to lookup a price history from last leagues. |
