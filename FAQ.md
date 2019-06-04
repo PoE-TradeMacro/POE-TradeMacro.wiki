@@ -166,3 +166,6 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 
 #### [21. Additional Macros hotkeys aren't working or can't be set via menu](#nr21)
 > Delete %Userprofile%\Documents\PoE-TradeMacro\AdditionalMacros.ini and restart the macro.
+
+#### [22. Running the macro slows down/freezes my PC](#nr21)
+> Could be related to your antivirus software placing Autohotkey into quarantine. Past issue with solutions: [Link ](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/946#issuecomment-475515230)
