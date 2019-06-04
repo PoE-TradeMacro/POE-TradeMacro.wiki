@@ -167,5 +167,8 @@ Quoted from [issue #291](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues
 #### [21. Additional Macros hotkeys aren't working or can't be set via menu](#nr21)
 > Delete %Userprofile%\Documents\PoE-TradeMacro\AdditionalMacros.ini and restart the macro.
 
-#### [22. Running the macro slows down/freezes my PC](#nr21)
-> Could be related to your antivirus software placing Autohotkey into quarantine. Past issue with solutions: [Link ](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/946#issuecomment-475515230)
+#### [22. Running the macro slows down/freezes my PC](#nr22)
+> Could be related to your antivirus software placing Autohotkey into quarantine. Past issue with solutions: [Link](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/946#issuecomment-475515230)
+
+#### [23. TradeMacro (or some files) being reported to be malicious/a virus](#nr23)
+> Some security suites are known to flag the macro or some of it's files. These are false positives. I can't really do much about it, when in doubt don't use the macro. Otherwise try to make exceptions for the macro folder or specific files that are being blocked/removed. One of the most recent issues with AVG: [Link](https://github.com/PoE-TradeMacro/POE-TradeMacro/issues/943).
