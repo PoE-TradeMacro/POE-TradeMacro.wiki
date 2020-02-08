@@ -1,5 +1,5 @@
 
-1. Install AHK (http://ahkscript.org)
+1. Install AHK (http://ahkscript.com)
 2. Download the [latest release](https://github.com/POE-TradeMacro/POE-TradeMacro/releases/latest) and extract the zip-file. 
 3. Make sure to run PoE in (borderless) windowed mode. Otherwise it won't work!
 4. Run **Run_TradeMacro.ahk**.
